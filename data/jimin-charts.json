@@ -1,6 +1,6 @@
 {
-  "updatedAt": "23/12/2026, 01:01:37 KST",
-  "totalEntries": 41,
+  "updatedAt": "23/12/2026, 02:01:26 KST",
+  "totalEntries": 42,
   "totalTop1": 2,
   "services": [
     "Apple  Music",
@@ -109,6 +109,16 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Norway",
+      "rank": 118,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Who",
@@ -340,7 +350,7 @@
       "rank": 11,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+3"
+      "movement24h": "+5"
     },
     {
       "title": "MUSE",
@@ -367,10 +377,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 26,
+      "rank": 27,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-22"
+      "movement24h": "-23"
     },
     {
       "title": "MUSE",
@@ -417,10 +427,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Thailand",
-      "rank": 149,
+      "rank": 150,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-85"
+      "movement24h": "-86"
     }
   ],
   "byService": {
@@ -618,6 +628,16 @@
         "movement24h": "="
       },
       {
+        "title": "Who",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Norway",
+        "rank": 118,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
@@ -712,10 +732,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 26,
+        "rank": 27,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-22"
+        "movement24h": "-23"
       },
       {
         "title": "MUSE",
@@ -762,10 +782,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Thailand",
-        "rank": 149,
+        "rank": 150,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-85"
+        "movement24h": "-86"
       }
     ],
     "Shazam": [
@@ -821,7 +841,7 @@
         "rank": 11,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+3"
+        "movement24h": "+5"
       },
       {
         "title": "MUSE",
@@ -878,7 +898,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 2,
+      "totalEntries": 3,
       "totalTop1": 0,
       "countriesTop1": []
     },
