@@ -1,6 +1,6 @@
 {
-  "updatedAt": "23/12/2026, 04:01:12 KST",
-  "totalEntries": 44,
+  "updatedAt": "23/12/2026, 05:01:18 KST",
+  "totalEntries": 45,
   "totalTop1": 2,
   "services": [
     "Apple Music",
@@ -19,77 +19,87 @@
       "rank": 3,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+1"
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "Spotify",
-      "country": "South Korea",
-      "rank": 8,
-      "isTop1": false,
-      "movementLive": null,
       "movement24h": "="
     },
     {
       "title": "Who",
       "type": "single",
       "service": "Spotify",
-      "country": "Venezuela",
-      "rank": 9,
+      "country": "South Korea",
+      "rank": 6,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+21"
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "Spotify",
-      "country": "Chile",
-      "rank": 28,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "+12"
+      "movement24h": "+2"
     },
     {
       "title": "Who",
       "type": "single",
       "service": "Spotify",
       "country": "Singapore",
-      "rank": 30,
+      "rank": 25,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "+5"
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "Spotify",
+      "country": "Chile",
+      "rank": 35,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-7"
     },
     {
       "title": "Who",
       "type": "single",
       "service": "Spotify",
       "country": "Costa Rica",
-      "rank": 36,
+      "rank": 67,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+13"
+      "movement24h": "-31"
     },
     {
       "title": "Who",
       "type": "single",
       "service": "Spotify",
       "country": "Japan",
-      "rank": 84,
+      "rank": 76,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+13"
+      "movement24h": "+8"
     },
     {
       "title": "Who",
       "type": "single",
       "service": "Spotify",
       "country": "Kazakhstan",
-      "rank": 126,
+      "rank": 98,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-15"
+      "movement24h": "+28"
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "Spotify",
+      "country": "Venezuela",
+      "rank": 158,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-149"
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "Spotify",
+      "country": "Paraguay",
+      "rank": 185,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Who",
@@ -176,7 +186,17 @@
       "type": "single",
       "service": "iTunes",
       "country": "Antigua and Barbuda",
-      "rank": 2,
+      "rank": 3,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Malaysia",
+      "rank": 4,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -186,30 +206,20 @@
       "type": "single",
       "service": "iTunes",
       "country": "Namibia",
-      "rank": 4,
+      "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-4"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 7,
+      "rank": 8,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-5"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Malaysia",
-      "rank": 15,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "-6"
     },
     {
       "title": "Christmas Love",
@@ -226,10 +236,10 @@
       "type": "single",
       "service": "Spotify",
       "country": "Belarus",
-      "rank": 75,
+      "rank": 107,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+70"
+      "movement24h": "-32"
     },
     {
       "title": "Like Crazy",
@@ -377,16 +387,6 @@
       "title": "MUSE",
       "type": "album",
       "service": "Apple Music",
-      "country": "Kazakhstan",
-      "rank": 140,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-59"
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "Apple Music",
       "country": "Macau",
       "rank": 191,
       "isTop1": false,
@@ -397,11 +397,21 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "country": "Malaysia",
-      "rank": 27,
+      "country": "Philippines",
+      "rank": 7,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-21"
+      "movement24h": "NE"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "iTunes",
+      "country": "Malaysia",
+      "rank": 32,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-26"
     },
     {
       "title": "MUSE",
@@ -448,10 +458,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Thailand",
-      "rank": 150,
+      "rank": 157,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-60"
+      "movement24h": "-67"
     }
   ],
   "byService": {
@@ -464,87 +474,97 @@
         "rank": 3,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+1"
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "Spotify",
-        "country": "South Korea",
-        "rank": 8,
-        "isTop1": false,
-        "movementLive": null,
         "movement24h": "="
       },
       {
         "title": "Who",
         "type": "single",
         "service": "Spotify",
-        "country": "Venezuela",
-        "rank": 9,
+        "country": "South Korea",
+        "rank": 6,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+21"
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "Spotify",
-        "country": "Chile",
-        "rank": 28,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "+12"
+        "movement24h": "+2"
       },
       {
         "title": "Who",
         "type": "single",
         "service": "Spotify",
         "country": "Singapore",
-        "rank": 30,
+        "rank": 25,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "+5"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "Spotify",
+        "country": "Chile",
+        "rank": 35,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-7"
       },
       {
         "title": "Who",
         "type": "single",
         "service": "Spotify",
         "country": "Costa Rica",
-        "rank": 36,
+        "rank": 67,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+13"
+        "movement24h": "-31"
       },
       {
         "title": "Who",
         "type": "single",
         "service": "Spotify",
         "country": "Japan",
-        "rank": 84,
+        "rank": 76,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+13"
+        "movement24h": "+8"
       },
       {
         "title": "Who",
         "type": "single",
         "service": "Spotify",
         "country": "Kazakhstan",
-        "rank": 126,
+        "rank": 98,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-15"
+        "movement24h": "+28"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "Spotify",
+        "country": "Venezuela",
+        "rank": 158,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-149"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "Spotify",
+        "country": "Paraguay",
+        "rank": 185,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "Like Crazy",
         "type": "single",
         "service": "Spotify",
         "country": "Belarus",
-        "rank": 75,
+        "rank": 107,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+70"
+        "movement24h": "-32"
       },
       {
         "title": "MUSE",
@@ -685,7 +705,17 @@
         "type": "single",
         "service": "iTunes",
         "country": "Antigua and Barbuda",
-        "rank": 2,
+        "rank": 3,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Malaysia",
+        "rank": 4,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -695,30 +725,20 @@
         "type": "single",
         "service": "iTunes",
         "country": "Namibia",
-        "rank": 4,
+        "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-4"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 7,
+        "rank": 8,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-5"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Malaysia",
-        "rank": 15,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "-6"
       },
       {
         "title": "Like Crazy",
@@ -764,11 +784,21 @@
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
-        "country": "Malaysia",
-        "rank": 27,
+        "country": "Philippines",
+        "rank": 7,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-21"
+        "movement24h": "NE"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "iTunes",
+        "country": "Malaysia",
+        "rank": 32,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-26"
       },
       {
         "title": "MUSE",
@@ -815,10 +845,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Thailand",
-        "rank": 150,
+        "rank": 157,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-60"
+        "movement24h": "-67"
       }
     ],
     "Shazam": [
@@ -890,16 +920,6 @@
         "title": "MUSE",
         "type": "album",
         "service": "Apple Music",
-        "country": "Kazakhstan",
-        "rank": 140,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-59"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
         "country": "Macau",
         "rank": 191,
         "isTop1": false,
@@ -933,7 +953,7 @@
       "title": "Who",
       "type": "single",
       "service": "Spotify",
-      "totalEntries": 8,
+      "totalEntries": 9,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -997,7 +1017,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "Apple Music",
-      "totalEntries": 4,
+      "totalEntries": 3,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -1005,7 +1025,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 6,
+      "totalEntries": 7,
       "totalTop1": 0,
       "countriesTop1": []
     }
