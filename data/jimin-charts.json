@@ -1,7 +1,7 @@
 {
-  "updatedAt": "23/12/2026, 10:01:22 KST",
+  "updatedAt": "23/12/2026, 11:01:15 KST",
   "totalEntries": 45,
-  "totalTop1": 2,
+  "totalTop1": 3,
   "services": [
     "Apple Music",
     "Apple  Music",
@@ -165,21 +165,21 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "country": "Niger",
+      "country": "Antigua and Barbuda",
       "rank": 1,
       "isTop1": true,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "NE"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "country": "Antigua and Barbuda",
-      "rank": 3,
-      "isTop1": false,
+      "country": "Niger",
+      "rank": 1,
+      "isTop1": true,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "="
     },
     {
       "title": "Christmas Love",
@@ -216,7 +216,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Taiwan",
-      "rank": 80,
+      "rank": 84,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -371,7 +371,7 @@
       "rank": 12,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+7"
+      "movement24h": "+9"
     },
     {
       "title": "MUSE",
@@ -428,10 +428,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 63,
+      "rank": 62,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
+      "movement24h": "="
     },
     {
       "title": "MUSE",
@@ -684,21 +684,21 @@
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Niger",
+        "country": "Antigua and Barbuda",
         "rank": 1,
         "isTop1": true,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "NE"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Antigua and Barbuda",
-        "rank": 3,
-        "isTop1": false,
+        "country": "Niger",
+        "rank": 1,
+        "isTop1": true,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "="
       },
       {
         "title": "Christmas Love",
@@ -735,7 +735,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Taiwan",
-        "rank": 80,
+        "rank": 84,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -815,10 +815,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 63,
+        "rank": 62,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
+        "movement24h": "="
       },
       {
         "title": "MUSE",
@@ -904,7 +904,7 @@
         "rank": 12,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+7"
+        "movement24h": "+9"
       },
       {
         "title": "MUSE",
@@ -934,8 +934,9 @@
       "type": "single",
       "service": "iTunes",
       "totalEntries": 6,
-      "totalTop1": 1,
+      "totalTop1": 2,
       "countriesTop1": [
+        "Antigua and Barbuda",
         "Niger"
       ]
     },
