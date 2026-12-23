@@ -1,5 +1,5 @@
 {
-  "updatedAt": "23/12/2026, 15:01:08 KST",
+  "updatedAt": "23/12/2026, 16:01:14 KST",
   "totalEntries": 45,
   "totalTop1": 3,
   "services": [
@@ -371,7 +371,7 @@
       "rank": 11,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+7"
+      "movement24h": "-2"
     },
     {
       "title": "MUSE",
@@ -411,7 +411,7 @@
       "rank": 41,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-34"
+      "movement24h": "-29"
     },
     {
       "title": "MUSE",
@@ -431,7 +431,7 @@
       "rank": 62,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -458,10 +458,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Thailand",
-      "rank": 189,
+      "rank": 196,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-83"
+      "movement24h": "-85"
     }
   ],
   "byService": {
@@ -798,7 +798,7 @@
         "rank": 41,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-34"
+        "movement24h": "-29"
       },
       {
         "title": "MUSE",
@@ -818,7 +818,7 @@
         "rank": 62,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
@@ -845,10 +845,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Thailand",
-        "rank": 189,
+        "rank": 196,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-83"
+        "movement24h": "-85"
       }
     ],
     "Shazam": [
@@ -904,7 +904,7 @@
         "rank": 11,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+7"
+        "movement24h": "-2"
       },
       {
         "title": "MUSE",
