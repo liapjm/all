@@ -1,5 +1,5 @@
 {
-  "updatedAt": "23/12/2026, 13:01:19 KST",
+  "updatedAt": "23/12/2026, 14:01:10 KST",
   "totalEntries": 45,
   "totalTop1": 3,
   "services": [
@@ -368,10 +368,10 @@
       "type": "album",
       "service": "Apple Music",
       "country": "Russia",
-      "rank": 12,
+      "rank": 11,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+9"
+      "movement24h": "+7"
     },
     {
       "title": "MUSE",
@@ -458,10 +458,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Thailand",
-      "rank": 182,
+      "rank": 189,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-76"
+      "movement24h": "-83"
     }
   ],
   "byService": {
@@ -845,10 +845,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Thailand",
-        "rank": 182,
+        "rank": 189,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-76"
+        "movement24h": "-83"
       }
     ],
     "Shazam": [
@@ -901,10 +901,10 @@
         "type": "album",
         "service": "Apple Music",
         "country": "Russia",
-        "rank": 12,
+        "rank": 11,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+9"
+        "movement24h": "+7"
       },
       {
         "title": "MUSE",
