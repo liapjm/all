@@ -1,6 +1,6 @@
 {
-  "updatedAt": "24/12/2026, 07:01:06 KST",
-  "totalEntries": 48,
+  "updatedAt": "24/12/2026, 08:01:17 KST",
+  "totalEntries": 49,
   "totalTop1": 6,
   "services": [
     "Apple Music",
@@ -448,6 +448,16 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
+      "country": "Vietnam",
+      "rank": 11,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "iTunes",
       "country": "Micronesia",
       "rank": 46,
       "isTop1": false,
@@ -750,6 +760,16 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "+4"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "iTunes",
+        "country": "Vietnam",
+        "rank": 11,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -1100,7 +1120,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 6,
+      "totalEntries": 7,
       "totalTop1": 0,
       "countriesTop1": []
     }
