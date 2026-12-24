@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24/12/2026, 09:01:18 KST",
+  "updatedAt": "24/12/2026, 10:04:25 KST",
   "totalEntries": 51,
   "totalTop1": 6,
   "services": [
@@ -210,7 +210,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-4"
     },
     {
       "title": "Christmas Love",
@@ -220,7 +220,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -230,7 +230,7 @@
       "rank": 13,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-5"
+      "movement24h": "-4"
     },
     {
       "title": "Christmas Love",
@@ -250,7 +250,7 @@
       "rank": 26,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-21"
+      "movement24h": "-20"
     },
     {
       "title": "Christmas Love",
@@ -462,7 +462,7 @@
       "rank": 3,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+4"
+      "movement24h": "+5"
     },
     {
       "title": "MUSE",
@@ -492,7 +492,7 @@
       "rank": 65,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-3"
     },
     {
       "title": "MUSE",
@@ -519,10 +519,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 99,
+      "rank": 100,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-64"
+      "movement24h": "-63"
     }
   ],
   "byService": {
@@ -779,7 +779,7 @@
         "rank": 3,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+4"
+        "movement24h": "+5"
       },
       {
         "title": "MUSE",
@@ -809,7 +809,7 @@
         "rank": 65,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-3"
       },
       {
         "title": "MUSE",
@@ -836,10 +836,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 99,
+        "rank": 100,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-64"
+        "movement24h": "-63"
       }
     ],
     "Shazam": [
@@ -955,7 +955,7 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-4"
       },
       {
         "title": "Christmas Love",
@@ -965,7 +965,7 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -975,7 +975,7 @@
         "rank": 13,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-5"
+        "movement24h": "-4"
       },
       {
         "title": "Christmas Love",
@@ -995,7 +995,7 @@
         "rank": 26,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-21"
+        "movement24h": "-20"
       },
       {
         "title": "Christmas Love",
