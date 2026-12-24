@@ -1,6 +1,6 @@
 {
-  "updatedAt": "24/12/2026, 15:01:23 KST",
-  "totalEntries": 52,
+  "updatedAt": "24/12/2026, 16:01:12 KST",
+  "totalEntries": 53,
   "totalTop1": 8,
   "services": [
     "Apple Music",
@@ -101,6 +101,16 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Brazil",
+      "rank": 39,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Who",
@@ -210,7 +220,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
@@ -220,7 +230,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-4"
     },
     {
       "title": "Christmas Love",
@@ -240,7 +250,7 @@
       "rank": 27,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-21"
+      "movement24h": "-20"
     },
     {
       "title": "Christmas Love",
@@ -290,7 +300,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-3"
     },
     {
       "title": "Closer Than This",
@@ -418,21 +428,21 @@
       "title": "MUSE",
       "type": "album",
       "service": "Apple Music",
-      "country": "Bhutan",
-      "rank": 16,
+      "country": "Russia",
+      "rank": 13,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "-2"
     },
     {
       "title": "MUSE",
       "type": "album",
       "service": "Apple Music",
-      "country": "Russia",
-      "rank": 17,
+      "country": "Bhutan",
+      "rank": 16,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-6"
+      "movement24h": "NE"
     },
     {
       "title": "MUSE",
@@ -472,7 +482,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+3"
+      "movement24h": "+6"
     },
     {
       "title": "MUSE",
@@ -532,7 +542,7 @@
       "rank": 101,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-64"
+      "movement24h": "-58"
     }
   ],
   "byService": {
@@ -715,6 +725,16 @@
         "title": "Who",
         "type": "single",
         "service": "iTunes",
+        "country": "Brazil",
+        "rank": 39,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "iTunes",
         "country": "Singapore",
         "rank": 48,
         "isTop1": false,
@@ -739,7 +759,7 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-3"
       },
       {
         "title": "Closer Than This",
@@ -789,7 +809,7 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+3"
+        "movement24h": "+6"
       },
       {
         "title": "MUSE",
@@ -849,7 +869,7 @@
         "rank": 101,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-64"
+        "movement24h": "-58"
       }
     ],
     "Shazam": [
@@ -975,7 +995,7 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
@@ -985,7 +1005,7 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-4"
       },
       {
         "title": "Christmas Love",
@@ -1005,7 +1025,7 @@
         "rank": 27,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-21"
+        "movement24h": "-20"
       },
       {
         "title": "Christmas Love",
@@ -1033,21 +1053,21 @@
         "title": "MUSE",
         "type": "album",
         "service": "Apple Music",
-        "country": "Bhutan",
-        "rank": 16,
+        "country": "Russia",
+        "rank": 13,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "-2"
       },
       {
         "title": "MUSE",
         "type": "album",
         "service": "Apple Music",
-        "country": "Russia",
-        "rank": 17,
+        "country": "Bhutan",
+        "rank": 16,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-6"
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -1127,7 +1147,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 3,
+      "totalEntries": 4,
       "totalTop1": 0,
       "countriesTop1": []
     },
