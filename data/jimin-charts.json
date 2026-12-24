@@ -1,9 +1,10 @@
 {
-  "updatedAt": "24/12/2026, 23:01:07 KST",
+  "updatedAt": "25/12/2026, 00:01:14 KST",
   "totalEntries": 54,
   "totalTop1": 6,
   "services": [
     "Apple Music",
+    "Apple  Music",
     "Deezer",
     "Shazam",
     "Spotify",
@@ -84,7 +85,7 @@
     {
       "title": "Who",
       "type": "single",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "country": "Macau",
       "rank": 188,
       "isTop1": false,
@@ -438,10 +439,10 @@
       "type": "album",
       "service": "Apple Music",
       "country": "Russia",
-      "rank": 20,
+      "rank": 26,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-8"
+      "movement24h": "-14"
     },
     {
       "title": "MUSE",
@@ -468,7 +469,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Taiwan",
-      "rank": 3,
+      "rank": 4,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -478,7 +479,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Greece",
-      "rank": 13,
+      "rank": 17,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -707,56 +708,16 @@
         "movement24h": "+17"
       }
     ],
-    "Apple Music": [
+    "Apple  Music": [
       {
         "title": "Who",
         "type": "single",
-        "service": "Apple Music",
+        "service": "Apple  Music",
         "country": "Macau",
         "rank": 188,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-14"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
-        "country": "Bhutan",
-        "rank": 16,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
-        "country": "Russia",
-        "rank": 20,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-8"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
-        "country": "Macau",
-        "rank": 170,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "+21"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
-        "country": "Costa Rica",
-        "rank": 177,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-120"
       }
     ],
     "iTunes": [
@@ -855,7 +816,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Taiwan",
-        "rank": 3,
+        "rank": 4,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -865,7 +826,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Greece",
-        "rank": 13,
+        "rank": 17,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -1106,6 +1067,48 @@
         "movementLive": null,
         "movement24h": "NE"
       }
+    ],
+    "Apple Music": [
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Bhutan",
+        "rank": 16,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Russia",
+        "rank": 26,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-14"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Macau",
+        "rank": 170,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "+21"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Costa Rica",
+        "rank": 177,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-120"
+      }
     ]
   },
   "summary": [
@@ -1153,7 +1156,7 @@
     {
       "title": "Who",
       "type": "single",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "totalEntries": 1,
       "totalTop1": 0,
       "countriesTop1": []
