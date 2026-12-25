@@ -1,5 +1,5 @@
 {
-  "updatedAt": "25/12/2026, 09:01:17 KST",
+  "updatedAt": "25/12/2026, 10:03:36 KST",
   "totalEntries": 53,
   "totalTop1": 6,
   "services": [
@@ -99,14 +99,14 @@
       "rank": 40,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-15"
+      "movement24h": "-14"
     },
     {
       "title": "Who",
       "type": "single",
       "service": "iTunes",
       "country": "Brazil",
-      "rank": 42,
+      "rank": 51,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -236,10 +236,10 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Jordan",
-      "rank": 25,
+      "rank": 26,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-15"
+      "movement24h": "-9"
     },
     {
       "title": "Christmas Love",
@@ -259,7 +259,7 @@
       "rank": 50,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-26"
+      "movement24h": "-24"
     },
     {
       "title": "Christmas Love",
@@ -276,7 +276,7 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Mexico",
-      "rank": 149,
+      "rank": 162,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -302,54 +302,54 @@
       "movement24h": "="
     },
     {
-      "title": "Closer Than This",
+      "title": "Like Crazy",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Belarus",
+      "rank": 5,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "Like Crazy",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Cape Verde",
+      "rank": 24,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "="
+    },
+    {
+      "title": "Like Crazy",
       "type": "single",
       "service": "iTunes",
       "country": "Guinea-Bissau",
-      "rank": 19,
+      "rank": 23,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
     },
     {
-      "title": "Closer Than This",
+      "title": "Like Crazy",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Niger",
+      "rank": 32,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "="
+    },
+    {
+      "title": "Like Crazy",
       "type": "single",
       "service": "iTunes",
       "country": "Micronesia",
-      "rank": 48,
+      "rank": 52,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
-    },
-    {
-      "title": "Closer Than This",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Gambia",
-      "rank": 55,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "="
-    },
-    {
-      "title": "Closer Than This",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Argentina",
-      "rank": 84,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-82"
-    },
-    {
-      "title": "Closer Than This",
-      "type": "single",
-      "service": "Deezer",
-      "country": "Argentina",
-      "rank": 6,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "+20"
+      "movement24h": "+2"
     }
   ],
   "albums": [
@@ -468,7 +468,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Greece",
-      "rank": 38,
+      "rank": 39,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -498,10 +498,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 59,
+      "rank": 62,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-48"
+      "movement24h": "-50"
     },
     {
       "title": "MUSE",
@@ -511,7 +511,7 @@
       "rank": 64,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+1"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -541,7 +541,7 @@
       "rank": 117,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-18"
+      "movement24h": "-17"
     }
   ],
   "byService": {
@@ -716,14 +716,14 @@
         "rank": 40,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-15"
+        "movement24h": "-14"
       },
       {
         "title": "Who",
         "type": "single",
         "service": "iTunes",
         "country": "Brazil",
-        "rank": 42,
+        "rank": 51,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -749,44 +749,54 @@
         "movement24h": "NE"
       },
       {
-        "title": "Closer Than This",
+        "title": "Like Crazy",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Belarus",
+        "rank": 5,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "Like Crazy",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Cape Verde",
+        "rank": 24,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "="
+      },
+      {
+        "title": "Like Crazy",
         "type": "single",
         "service": "iTunes",
         "country": "Guinea-Bissau",
-        "rank": 19,
+        "rank": 23,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
       },
       {
-        "title": "Closer Than This",
+        "title": "Like Crazy",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Niger",
+        "rank": 32,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "="
+      },
+      {
+        "title": "Like Crazy",
         "type": "single",
         "service": "iTunes",
         "country": "Micronesia",
-        "rank": 48,
+        "rank": 52,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
-      },
-      {
-        "title": "Closer Than This",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Gambia",
-        "rank": 55,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "="
-      },
-      {
-        "title": "Closer Than This",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Argentina",
-        "rank": 84,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-82"
+        "movement24h": "+2"
       },
       {
         "title": "MUSE",
@@ -803,7 +813,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Greece",
-        "rank": 38,
+        "rank": 39,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -833,10 +843,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 59,
+        "rank": 62,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-48"
+        "movement24h": "-50"
       },
       {
         "title": "MUSE",
@@ -846,7 +856,7 @@
         "rank": 64,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+1"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
@@ -876,7 +886,7 @@
         "rank": 117,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-18"
+        "movement24h": "-17"
       }
     ],
     "Shazam": [
@@ -921,16 +931,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
-      },
-      {
-        "title": "Closer Than This",
-        "type": "single",
-        "service": "Deezer",
-        "country": "Argentina",
-        "rank": 6,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "+20"
       }
     ],
     "iTunes (4x #1)": [
@@ -1019,10 +1019,10 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Jordan",
-        "rank": 25,
+        "rank": 26,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-15"
+        "movement24h": "-9"
       },
       {
         "title": "Christmas Love",
@@ -1042,7 +1042,7 @@
         "rank": 50,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-26"
+        "movement24h": "-24"
       },
       {
         "title": "Christmas Love",
@@ -1059,7 +1059,7 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Mexico",
-        "rank": 149,
+        "rank": 162,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -1163,18 +1163,10 @@
       "countriesTop1": []
     },
     {
-      "title": "Closer Than This",
+      "title": "Like Crazy",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 4,
-      "totalTop1": 0,
-      "countriesTop1": []
-    },
-    {
-      "title": "Closer Than This",
-      "type": "single",
-      "service": "Deezer",
-      "totalEntries": 1,
+      "totalEntries": 5,
       "totalTop1": 0,
       "countriesTop1": []
     },
