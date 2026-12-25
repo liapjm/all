@@ -1,9 +1,9 @@
 {
-  "updatedAt": "26/12/2026, 03:01:15 KST",
-  "totalEntries": 51,
+  "updatedAt": "26/12/2026, 04:01:21 KST",
+  "totalEntries": 52,
   "totalTop1": 5,
   "services": [
-    "Apple  Music",
+    "Apple Music",
     "Deezer",
     "Shazam",
     "Spotify",
@@ -219,7 +219,7 @@
       "rank": 15,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-12"
+      "movement24h": "-11"
     },
     {
       "title": "Christmas Love",
@@ -249,7 +249,7 @@
       "rank": 30,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-10"
+      "movement24h": "-7"
     },
     {
       "title": "Christmas Love",
@@ -259,7 +259,17 @@
       "rank": 58,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-18"
+      "movement24h": "-10"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes (4x #1)",
+      "country": "Brazil",
+      "rank": 88,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Christmas Love",
@@ -426,22 +436,22 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
-      "country": "Bhutan",
-      "rank": 27,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-11"
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "country": "Russia",
       "rank": 33,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-7"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "Apple Music",
+      "country": "Bhutan",
+      "rank": 102,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-75"
     },
     {
       "title": "MUSE",
@@ -461,7 +471,7 @@
       "rank": 60,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-30"
+      "movement24h": "-21"
     },
     {
       "title": "MUSE",
@@ -491,7 +501,7 @@
       "rank": 82,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-59"
+      "movement24h": "-55"
     },
     {
       "title": "MUSE",
@@ -511,7 +521,7 @@
       "rank": 87,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-50"
+      "movement24h": "-34"
     },
     {
       "title": "MUSE",
@@ -521,7 +531,7 @@
       "rank": 131,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-23"
+      "movement24h": "-18"
     }
   ],
   "byService": {
@@ -776,7 +786,7 @@
         "rank": 60,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-30"
+        "movement24h": "-21"
       },
       {
         "title": "MUSE",
@@ -806,7 +816,7 @@
         "rank": 82,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-59"
+        "movement24h": "-55"
       },
       {
         "title": "MUSE",
@@ -826,7 +836,7 @@
         "rank": 87,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-50"
+        "movement24h": "-34"
       },
       {
         "title": "MUSE",
@@ -836,7 +846,7 @@
         "rank": 131,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-23"
+        "movement24h": "-18"
       }
     ],
     "Shazam": [
@@ -972,7 +982,7 @@
         "rank": 15,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-12"
+        "movement24h": "-11"
       },
       {
         "title": "Christmas Love",
@@ -1002,7 +1012,7 @@
         "rank": 30,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-10"
+        "movement24h": "-7"
       },
       {
         "title": "Christmas Love",
@@ -1012,7 +1022,17 @@
         "rank": 58,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-18"
+        "movement24h": "-10"
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes (4x #1)",
+        "country": "Brazil",
+        "rank": 88,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "Christmas Love",
@@ -1025,26 +1045,26 @@
         "movement24h": "NE"
       }
     ],
-    "Apple  Music": [
+    "Apple Music": [
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple  Music",
-        "country": "Bhutan",
-        "rank": 27,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-11"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple  Music",
+        "service": "Apple Music",
         "country": "Russia",
         "rank": 33,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-7"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Bhutan",
+        "rank": 102,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-75"
       }
     ]
   },
@@ -1053,7 +1073,7 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes (4x #1)",
-      "totalEntries": 13,
+      "totalEntries": 14,
       "totalTop1": 4,
       "countriesTop1": [
         "Argentina",
@@ -1131,7 +1151,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "totalEntries": 2,
       "totalTop1": 0,
       "countriesTop1": []
