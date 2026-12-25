@@ -1,6 +1,6 @@
 {
-  "updatedAt": "25/12/2026, 13:01:13 KST",
-  "totalEntries": 53,
+  "updatedAt": "25/12/2026, 14:01:12 KST",
+  "totalEntries": 52,
   "totalTop1": 6,
   "services": [
     "Apple  Music",
@@ -274,16 +274,6 @@
     {
       "title": "Christmas Love",
       "type": "single",
-      "service": "iTunes (4x #1)",
-      "country": "Mexico",
-      "rank": 187,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
       "service": "Shazam",
       "country": "Singapore",
       "rank": 76,
@@ -498,10 +488,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 62,
+      "rank": 63,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-50"
+      "movement24h": "-51"
     },
     {
       "title": "MUSE",
@@ -843,10 +833,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 62,
+        "rank": 63,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-50"
+        "movement24h": "-51"
       },
       {
         "title": "MUSE",
@@ -1053,16 +1043,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes (4x #1)",
-        "country": "Mexico",
-        "rank": 187,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
       }
     ],
     "Apple  Music": [
@@ -1093,7 +1073,7 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes (4x #1)",
-      "totalEntries": 13,
+      "totalEntries": 12,
       "totalTop1": 4,
       "countriesTop1": [
         "Argentina",
