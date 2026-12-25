@@ -1,5 +1,5 @@
 {
-  "updatedAt": "25/12/2026, 10:03:36 KST",
+  "updatedAt": "25/12/2026, 11:01:15 KST",
   "totalEntries": 53,
   "totalTop1": 6,
   "services": [
@@ -126,7 +126,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Thailand",
-      "rank": 107,
+      "rank": 109,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -226,10 +226,10 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Malaysia",
-      "rank": 19,
+      "rank": 20,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-15"
     },
     {
       "title": "Christmas Love",
@@ -246,7 +246,7 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Taiwan",
-      "rank": 33,
+      "rank": 34,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -256,17 +256,17 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Namibia",
-      "rank": 50,
+      "rank": 51,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-24"
+      "movement24h": "-25"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Peru",
-      "rank": 80,
+      "rank": 87,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -743,7 +743,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Thailand",
-        "rank": 107,
+        "rank": 109,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -1009,10 +1009,10 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Malaysia",
-        "rank": 19,
+        "rank": 20,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-15"
       },
       {
         "title": "Christmas Love",
@@ -1029,7 +1029,7 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Taiwan",
-        "rank": 33,
+        "rank": 34,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -1039,17 +1039,17 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Namibia",
-        "rank": 50,
+        "rank": 51,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-24"
+        "movement24h": "-25"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Peru",
-        "rank": 80,
+        "rank": 87,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
