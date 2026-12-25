@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/2026, 01:01:28 KST",
+  "updatedAt": "26/12/2026, 02:01:04 KST",
   "totalEntries": 51,
   "totalTop1": 5,
   "services": [
@@ -246,10 +246,10 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Namibia",
-      "rank": 57,
+      "rank": 58,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-17"
+      "movement24h": "-18"
     },
     {
       "title": "Christmas Love",
@@ -428,10 +428,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 28,
+      "rank": 33,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-7"
     },
     {
       "title": "MUSE",
@@ -448,10 +448,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 54,
+      "rank": 60,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-24"
+      "movement24h": "-30"
     },
     {
       "title": "MUSE",
@@ -518,10 +518,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 128,
+      "rank": 131,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-20"
+      "movement24h": "-23"
     }
   ],
   "byService": {
@@ -763,10 +763,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 54,
+        "rank": 60,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-24"
+        "movement24h": "-30"
       },
       {
         "title": "MUSE",
@@ -833,10 +833,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 128,
+        "rank": 131,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-20"
+        "movement24h": "-23"
       }
     ],
     "Shazam": [
@@ -1009,10 +1009,10 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Namibia",
-        "rank": 57,
+        "rank": 58,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-17"
+        "movement24h": "-18"
       },
       {
         "title": "Christmas Love",
@@ -1041,10 +1041,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 28,
+        "rank": 33,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-7"
       }
     ]
   },
