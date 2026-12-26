@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/2026, 21:01:12 KST",
+  "updatedAt": "26/12/2026, 22:01:03 KST",
   "totalEntries": 48,
   "totalTop1": 3,
   "services": [
@@ -208,7 +208,7 @@
       "rank": 11,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+25"
+      "movement24h": "-5"
     },
     {
       "title": "Christmas Love",
@@ -218,7 +218,7 @@
       "rank": 15,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-9"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -238,7 +238,7 @@
       "rank": 42,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "-33"
     },
     {
       "title": "Christmas Love",
@@ -248,7 +248,7 @@
       "rank": 73,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-18"
+      "movement24h": "-16"
     },
     {
       "title": "Christmas Love",
@@ -258,7 +258,7 @@
       "rank": 90,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "-68"
     },
     {
       "title": "Christmas Love",
@@ -308,7 +308,7 @@
       "rank": 31,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-23"
+      "movement24h": "-21"
     },
     {
       "title": "Like Crazy",
@@ -440,7 +440,7 @@
       "rank": 51,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+13"
+      "movement24h": "+14"
     },
     {
       "title": "MUSE",
@@ -460,7 +460,7 @@
       "rank": 76,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-25"
+      "movement24h": "-24"
     },
     {
       "title": "MUSE",
@@ -477,10 +477,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 123,
+      "rank": 124,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-52"
+      "movement24h": "-48"
     },
     {
       "title": "MUSE",
@@ -490,7 +490,7 @@
       "rank": 145,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-20"
+      "movement24h": "-18"
     }
   ],
   "byService": {
@@ -755,7 +755,7 @@
         "rank": 11,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+25"
+        "movement24h": "-5"
       },
       {
         "title": "Christmas Love",
@@ -765,7 +765,7 @@
         "rank": 15,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-9"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -785,7 +785,7 @@
         "rank": 42,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "-33"
       },
       {
         "title": "Christmas Love",
@@ -795,7 +795,7 @@
         "rank": 73,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-18"
+        "movement24h": "-16"
       },
       {
         "title": "Christmas Love",
@@ -805,7 +805,7 @@
         "rank": 90,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "-68"
       },
       {
         "title": "Like Crazy",
@@ -835,7 +835,7 @@
         "rank": 31,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-23"
+        "movement24h": "-21"
       },
       {
         "title": "Like Crazy",
@@ -875,7 +875,7 @@
         "rank": 51,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+13"
+        "movement24h": "+14"
       },
       {
         "title": "MUSE",
@@ -895,7 +895,7 @@
         "rank": 76,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-25"
+        "movement24h": "-24"
       },
       {
         "title": "MUSE",
@@ -912,10 +912,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 123,
+        "rank": 124,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-52"
+        "movement24h": "-48"
       },
       {
         "title": "MUSE",
@@ -925,7 +925,7 @@
         "rank": 145,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-20"
+        "movement24h": "-18"
       }
     ],
     "Shazam": [
