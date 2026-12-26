@@ -1,5 +1,5 @@
 {
-  "updatedAt": "27/12/2026, 01:01:16 KST",
+  "updatedAt": "27/12/2026, 02:01:21 KST",
   "totalEntries": 48,
   "totalTop1": 3,
   "services": [
@@ -225,10 +225,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 36,
+      "rank": 38,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-9"
     },
     {
       "title": "Christmas Love",
@@ -410,7 +410,7 @@
       "rank": 16,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+12"
+      "movement24h": "+17"
     },
     {
       "title": "MUSE",
@@ -437,10 +437,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 52,
+      "rank": 53,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+13"
+      "movement24h": "+12"
     },
     {
       "title": "MUSE",
@@ -477,10 +477,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 140,
+      "rank": 141,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-56"
+      "movement24h": "-57"
     },
     {
       "title": "MUSE",
@@ -772,10 +772,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 36,
+        "rank": 38,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-9"
       },
       {
         "title": "Christmas Love",
@@ -872,10 +872,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 52,
+        "rank": 53,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+13"
+        "movement24h": "+12"
       },
       {
         "title": "MUSE",
@@ -912,10 +912,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 140,
+        "rank": 141,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-56"
+        "movement24h": "-57"
       },
       {
         "title": "MUSE",
@@ -971,7 +971,7 @@
         "rank": 16,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+12"
+        "movement24h": "+17"
       },
       {
         "title": "MUSE",
