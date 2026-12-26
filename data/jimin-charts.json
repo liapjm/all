@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/2026, 11:01:17 KST",
+  "updatedAt": "26/12/2026, 12:01:21 KST",
   "totalEntries": 51,
   "totalTop1": 4,
   "services": [
@@ -256,17 +256,17 @@
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Namibia",
-      "rank": 67,
+      "rank": 68,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-16"
+      "movement24h": "-17"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Brazil",
-      "rank": 160,
+      "rank": 166,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -508,10 +508,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 101,
+      "rank": 104,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-39"
+      "movement24h": "-42"
     },
     {
       "title": "MUSE",
@@ -813,10 +813,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 101,
+        "rank": 104,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-39"
+        "movement24h": "-42"
       },
       {
         "title": "MUSE",
@@ -999,17 +999,17 @@
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Namibia",
-        "rank": 67,
+        "rank": 68,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-16"
+        "movement24h": "-17"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Brazil",
-        "rank": 160,
+        "rank": 166,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
