@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/2026, 09:01:25 KST",
+  "updatedAt": "26/12/2026, 10:01:13 KST",
   "totalEntries": 52,
   "totalTop1": 4,
   "services": [
@@ -229,7 +229,7 @@
       "rank": 31,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-5"
     },
     {
       "title": "Christmas Love",
@@ -259,14 +259,14 @@
       "rank": 65,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-16"
+      "movement24h": "-14"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes (4x #1)",
       "country": "Brazil",
-      "rank": 135,
+      "rank": 160,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -279,7 +279,7 @@
       "rank": 180,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-103"
+      "movement24h": "-93"
     },
     {
       "title": "Christmas Love",
@@ -339,7 +339,7 @@
       "rank": 26,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "-21"
     },
     {
       "title": "Like Crazy",
@@ -359,7 +359,7 @@
       "rank": 52,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+2"
+      "movement24h": "="
     }
   ],
   "albums": [
@@ -511,7 +511,7 @@
       "rank": 95,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-36"
+      "movement24h": "-33"
     },
     {
       "title": "MUSE",
@@ -521,7 +521,7 @@
       "rank": 97,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-59"
+      "movement24h": "-58"
     },
     {
       "title": "MUSE",
@@ -531,7 +531,7 @@
       "rank": 137,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-22"
+      "movement24h": "-20"
     }
   ],
   "byService": {
@@ -746,7 +746,7 @@
         "rank": 26,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "-21"
       },
       {
         "title": "Like Crazy",
@@ -766,7 +766,7 @@
         "rank": 52,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+2"
+        "movement24h": "="
       },
       {
         "title": "MUSE",
@@ -826,7 +826,7 @@
         "rank": 95,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-36"
+        "movement24h": "-33"
       },
       {
         "title": "MUSE",
@@ -836,7 +836,7 @@
         "rank": 97,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-59"
+        "movement24h": "-58"
       },
       {
         "title": "MUSE",
@@ -846,7 +846,7 @@
         "rank": 137,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-22"
+        "movement24h": "-20"
       }
     ],
     "Shazam": [
@@ -992,7 +992,7 @@
         "rank": 31,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-5"
       },
       {
         "title": "Christmas Love",
@@ -1022,14 +1022,14 @@
         "rank": 65,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-16"
+        "movement24h": "-14"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes (4x #1)",
         "country": "Brazil",
-        "rank": 135,
+        "rank": 160,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -1042,7 +1042,7 @@
         "rank": 180,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-103"
+        "movement24h": "-93"
       }
     ],
     "Apple  Music": [
