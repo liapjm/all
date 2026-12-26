@@ -1,6 +1,6 @@
 {
-  "updatedAt": "26/12/2026, 13:01:14 KST",
-  "totalEntries": 51,
+  "updatedAt": "26/12/2026, 14:01:12 KST",
+  "totalEntries": 50,
   "totalTop1": 3,
   "services": [
     "Apple  Music",
@@ -264,16 +264,6 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "country": "Brazil",
-      "rank": 166,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
       "country": "Peru",
       "rank": 200,
       "isTop1": false,
@@ -437,10 +427,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 33,
+      "rank": 25,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "+4"
     },
     {
       "title": "MUSE",
@@ -831,16 +821,6 @@
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Brazil",
-        "rank": 166,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
         "country": "Peru",
         "rank": 200,
         "isTop1": false,
@@ -1028,10 +1008,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 33,
+        "rank": 25,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "+4"
       },
       {
         "title": "MUSE",
@@ -1050,7 +1030,7 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 14,
+      "totalEntries": 13,
       "totalTop1": 3,
       "countriesTop1": [
         "Argentina",
