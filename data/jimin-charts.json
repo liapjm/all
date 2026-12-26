@@ -1,5 +1,5 @@
 {
-  "updatedAt": "26/12/2026, 19:01:07 KST",
+  "updatedAt": "26/12/2026, 20:01:18 KST",
   "totalEntries": 46,
   "totalTop1": 3,
   "services": [
@@ -235,7 +235,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Costa Rica",
-      "rank": 87,
+      "rank": 90,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -387,10 +387,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 18,
+      "rank": 16,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+3"
+      "movement24h": "+5"
     },
     {
       "title": "MUSE",
@@ -457,10 +457,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 119,
+      "rank": 123,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-48"
+      "movement24h": "-52"
     },
     {
       "title": "MUSE",
@@ -762,7 +762,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Costa Rica",
-        "rank": 87,
+        "rank": 90,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -872,10 +872,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 119,
+        "rank": 123,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-48"
+        "movement24h": "-52"
       },
       {
         "title": "MUSE",
@@ -928,10 +928,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 18,
+        "rank": 16,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+3"
+        "movement24h": "+5"
       },
       {
         "title": "MUSE",
