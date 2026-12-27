@@ -1,7 +1,7 @@
 {
-  "updatedAt": "28/12/2026, 05:01:17 KST",
+  "updatedAt": "28/12/2026, 06:01:04 KST",
   "totalEntries": 46,
-  "totalTop1": 2,
+  "totalTop1": 1,
   "services": [
     "Apple Music",
     "Apple  Music",
@@ -176,10 +176,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Niger",
-      "rank": 1,
-      "isTop1": true,
+      "rank": 2,
+      "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
@@ -256,10 +256,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Namibia",
-      "rank": 94,
+      "rank": 97,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-17"
     },
     {
       "title": "Christmas Love",
@@ -388,10 +388,10 @@
       "type": "album",
       "service": "Apple Music",
       "country": "Russia",
-      "rank": 16,
+      "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+3"
+      "movement24h": "="
     },
     {
       "title": "MUSE",
@@ -705,10 +705,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Niger",
-        "rank": 1,
-        "isTop1": true,
+        "rank": 2,
+        "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
@@ -785,10 +785,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Namibia",
-        "rank": 94,
+        "rank": 97,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-17"
       },
       {
         "title": "Be Mine",
@@ -941,10 +941,10 @@
         "type": "album",
         "service": "Apple Music",
         "country": "Russia",
-        "rank": 16,
+        "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+3"
+        "movement24h": "="
       }
     ]
   },
@@ -954,10 +954,9 @@
       "type": "single",
       "service": "iTunes",
       "totalEntries": 10,
-      "totalTop1": 2,
+      "totalTop1": 1,
       "countriesTop1": [
-        "Gambia",
-        "Niger"
+        "Gambia"
       ]
     },
     {
