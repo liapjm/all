@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28/12/2026, 01:01:11 KST",
+  "updatedAt": "28/12/2026, 02:01:17 KST",
   "totalEntries": 50,
   "totalTop1": 2,
   "services": [
@@ -421,7 +421,7 @@
       "rank": 17,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
+      "movement24h": "+2"
     },
     {
       "title": "MUSE",
@@ -458,10 +458,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 52,
+      "rank": 54,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+1"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -895,10 +895,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 52,
+        "rank": 54,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+1"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
@@ -1004,7 +1004,7 @@
         "rank": 17,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
+        "movement24h": "+2"
       },
       {
         "title": "MUSE",
