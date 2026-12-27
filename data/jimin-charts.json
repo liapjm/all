@@ -1,5 +1,5 @@
 {
-  "updatedAt": "27/12/2026, 10:01:14 KST",
+  "updatedAt": "27/12/2026, 11:01:11 KST",
   "totalEntries": 50,
   "totalTop1": 2,
   "services": [
@@ -116,7 +116,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 58,
+      "rank": 59,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -216,10 +216,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Antigua and Barbuda",
-      "rank": 9,
+      "rank": 10,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-3"
     },
     {
       "title": "Christmas Love",
@@ -256,17 +256,17 @@
       "type": "single",
       "service": "iTunes",
       "country": "Namibia",
-      "rank": 87,
+      "rank": 88,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-20"
+      "movement24h": "-21"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Russia",
-      "rank": 152,
+      "rank": 157,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -316,10 +316,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Niger",
-      "rank": 31,
+      "rank": 29,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+2"
     },
     {
       "title": "Like Crazy",
@@ -336,10 +336,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Belarus",
-      "rank": 61,
+      "rank": 64,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-34"
+      "movement24h": "-37"
     }
   ],
   "albums": [
@@ -431,7 +431,7 @@
       "rank": 21,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+11"
+      "movement24h": "+12"
     },
     {
       "title": "MUSE",
@@ -458,10 +458,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 53,
+      "rank": 52,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -488,20 +488,20 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 96,
+      "rank": 99,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-30"
+      "movement24h": "-33"
     },
     {
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 159,
+      "rank": 160,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-58"
+      "movement24h": "-59"
     },
     {
       "title": "MUSE",
@@ -705,7 +705,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 58,
+        "rank": 59,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -785,10 +785,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Antigua and Barbuda",
-        "rank": 9,
+        "rank": 10,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-3"
       },
       {
         "title": "Christmas Love",
@@ -825,17 +825,17 @@
         "type": "single",
         "service": "iTunes",
         "country": "Namibia",
-        "rank": 87,
+        "rank": 88,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-20"
+        "movement24h": "-21"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Russia",
-        "rank": 152,
+        "rank": 157,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -865,10 +865,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Niger",
-        "rank": 31,
+        "rank": 29,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+2"
       },
       {
         "title": "Like Crazy",
@@ -885,10 +885,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Belarus",
-        "rank": 61,
+        "rank": 64,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-34"
+        "movement24h": "-37"
       },
       {
         "title": "MUSE",
@@ -905,10 +905,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 53,
+        "rank": 52,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
@@ -935,20 +935,20 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 96,
+        "rank": 99,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-30"
+        "movement24h": "-33"
       },
       {
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 159,
+        "rank": 160,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-58"
+        "movement24h": "-59"
       },
       {
         "title": "MUSE",
@@ -1014,7 +1014,7 @@
         "rank": 21,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+11"
+        "movement24h": "+12"
       },
       {
         "title": "MUSE",
