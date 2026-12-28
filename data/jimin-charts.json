@@ -1,10 +1,9 @@
 {
-  "updatedAt": "28/12/2026, 19:01:19 KST",
+  "updatedAt": "28/12/2026, 20:01:16 KST",
   "totalEntries": 42,
   "totalTop1": 1,
   "services": [
     "Apple Music",
-    "Apple  Music",
     "Deezer",
     "Shazam",
     "Spotify",
@@ -94,7 +93,7 @@
     {
       "title": "Who",
       "type": "single",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "country": "Belarus",
       "rank": 181,
       "isTop1": false,
@@ -418,20 +417,20 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 182,
+      "rank": 184,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-15"
+      "movement24h": "-17"
     },
     {
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 196,
+      "rank": 197,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-19"
+      "movement24h": "-20"
     }
   ],
   "byService": {
@@ -607,16 +606,36 @@
         "movement24h": "-25"
       }
     ],
-    "Apple  Music": [
+    "Apple Music": [
       {
         "title": "Who",
         "type": "single",
-        "service": "Apple  Music",
+        "service": "Apple Music",
         "country": "Belarus",
         "rank": 181,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-16"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Belarus",
+        "rank": 5,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "+16"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple Music",
+        "country": "Russia",
+        "rank": 18,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-1"
       }
     ],
     "iTunes": [
@@ -775,20 +794,20 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 182,
+        "rank": 184,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-15"
+        "movement24h": "-17"
       },
       {
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 196,
+        "rank": 197,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-19"
+        "movement24h": "-20"
       }
     ],
     "Shazam": [
@@ -844,28 +863,6 @@
         "movementLive": null,
         "movement24h": "NE"
       }
-    ],
-    "Apple Music": [
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
-        "country": "Belarus",
-        "rank": 5,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "+16"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "Apple Music",
-        "country": "Russia",
-        "rank": 18,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-1"
-      }
     ]
   },
   "summary": [
@@ -890,7 +887,7 @@
     {
       "title": "Who",
       "type": "single",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "totalEntries": 1,
       "totalTop1": 0,
       "countriesTop1": []
