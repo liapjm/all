@@ -1,6 +1,6 @@
 {
-  "updatedAt": "28/12/2026, 14:01:16 KST",
-  "totalEntries": 48,
+  "updatedAt": "28/12/2026, 15:01:26 KST",
+  "totalEntries": 47,
   "totalTop1": 1,
   "services": [
     "Apple Music",
@@ -236,10 +236,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 60,
+      "rank": 73,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-53"
+      "movement24h": "-66"
     },
     {
       "title": "Christmas Love",
@@ -408,10 +408,10 @@
       "type": "album",
       "service": "Apple Music",
       "country": "Russia",
-      "rank": 20,
+      "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-3"
     },
     {
       "title": "MUSE",
@@ -458,20 +458,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 116,
+      "rank": 117,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-17"
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "iTunes",
-      "country": "Japan",
-      "rank": 159,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "-18"
     },
     {
       "title": "MUSE",
@@ -775,10 +765,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 60,
+        "rank": 73,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-53"
+        "movement24h": "-66"
       },
       {
         "title": "Christmas Love",
@@ -885,20 +875,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 116,
+        "rank": 117,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-17"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "iTunes",
-        "country": "Japan",
-        "rank": 159,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "-18"
       },
       {
         "title": "MUSE",
@@ -981,10 +961,10 @@
         "type": "album",
         "service": "Apple Music",
         "country": "Russia",
-        "rank": 20,
+        "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-3"
       }
     ]
   },
@@ -1083,7 +1063,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 8,
+      "totalEntries": 7,
       "totalTop1": 0,
       "countriesTop1": []
     }
