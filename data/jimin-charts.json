@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28/12/2026, 21:01:16 KST",
+  "updatedAt": "28/12/2026, 22:01:10 KST",
   "totalEntries": 43,
   "totalTop1": 1,
   "services": [
@@ -209,7 +209,7 @@
       "rank": 47,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-3"
     },
     {
       "title": "Christmas Love",
@@ -219,7 +219,7 @@
       "rank": 125,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-80"
+      "movement24h": "-78"
     },
     {
       "title": "Christmas Love",
@@ -229,7 +229,7 @@
       "rank": 148,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-130"
+      "movement24h": "-123"
     },
     {
       "title": "Christmas Love",
@@ -421,17 +421,17 @@
       "rank": 120,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-13"
+      "movement24h": "-12"
     },
     {
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 184,
+      "rank": 185,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-17"
+      "movement24h": "-14"
     },
     {
       "title": "MUSE",
@@ -441,7 +441,7 @@
       "rank": 197,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-20"
+      "movement24h": "-16"
     }
   ],
   "byService": {
@@ -718,7 +718,7 @@
         "rank": 47,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-3"
       },
       {
         "title": "Christmas Love",
@@ -728,7 +728,7 @@
         "rank": 125,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-80"
+        "movement24h": "-78"
       },
       {
         "title": "Christmas Love",
@@ -738,7 +738,7 @@
         "rank": 148,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-130"
+        "movement24h": "-123"
       },
       {
         "title": "MUSE",
@@ -788,17 +788,17 @@
         "rank": 120,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-13"
+        "movement24h": "-12"
       },
       {
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 184,
+        "rank": 185,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-17"
+        "movement24h": "-14"
       },
       {
         "title": "MUSE",
@@ -808,7 +808,7 @@
         "rank": 197,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-20"
+        "movement24h": "-16"
       }
     ],
     "Shazam": [
