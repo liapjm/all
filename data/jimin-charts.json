@@ -1,9 +1,8 @@
 {
-  "updatedAt": "29/12/2026, 04:01:18 KST",
-  "totalEntries": 41,
+  "updatedAt": "29/12/2026, 05:01:20 KST",
+  "totalEntries": 43,
   "totalTop1": 1,
   "services": [
-    "Apple Music",
     "Apple  Music",
     "Deezer",
     "Shazam",
@@ -94,16 +93,6 @@
     {
       "title": "Who",
       "type": "single",
-      "service": "Apple  Music",
-      "country": "Belarus",
-      "rank": 181,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-16"
-    },
-    {
-      "title": "Who",
-      "type": "single",
       "service": "iTunes",
       "country": "Guinea-Bissau",
       "rank": 17,
@@ -116,7 +105,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 19,
+      "rank": 22,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -206,20 +195,20 @@
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 48,
+      "rank": 49,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-5"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Argentina",
-      "rank": 131,
+      "rank": 133,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-67"
+      "movement24h": "-69"
     },
     {
       "title": "Christmas Love",
@@ -346,7 +335,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "country": "Russia",
       "rank": 18,
       "isTop1": false,
@@ -356,12 +345,42 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
+      "country": "Bhutan",
+      "rank": 41,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "Apple  Music",
+      "country": "Costa Rica",
+      "rank": 50,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "Apple  Music",
       "country": "Belarus",
       "rank": 51,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-46"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "Apple  Music",
+      "country": "Venezuela",
+      "rank": 85,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "MUSE",
@@ -597,18 +616,6 @@
         "movement24h": "-25"
       }
     ],
-    "Apple  Music": [
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "Apple  Music",
-        "country": "Belarus",
-        "rank": 181,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-16"
-      }
-    ],
     "iTunes": [
       {
         "title": "Who",
@@ -625,7 +632,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 19,
+        "rank": 22,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -695,20 +702,20 @@
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 48,
+        "rank": 49,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-5"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Argentina",
-        "rank": 131,
+        "rank": 133,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-67"
+        "movement24h": "-69"
       },
       {
         "title": "MUSE",
@@ -825,11 +832,11 @@
         "movement24h": "NE"
       }
     ],
-    "Apple Music": [
+    "Apple  Music": [
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple Music",
+        "service": "Apple  Music",
         "country": "Russia",
         "rank": 18,
         "isTop1": false,
@@ -839,12 +846,42 @@
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple Music",
+        "service": "Apple  Music",
+        "country": "Bhutan",
+        "rank": 41,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple  Music",
+        "country": "Costa Rica",
+        "rank": 50,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple  Music",
         "country": "Belarus",
         "rank": 51,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-46"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "Apple  Music",
+        "country": "Venezuela",
+        "rank": 85,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       }
     ]
   },
@@ -864,14 +901,6 @@
       "type": "single",
       "service": "Spotify",
       "totalEntries": 8,
-      "totalTop1": 0,
-      "countriesTop1": []
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "Apple  Music",
-      "totalEntries": 1,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -942,8 +971,8 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
-      "totalEntries": 2,
+      "service": "Apple  Music",
+      "totalEntries": 5,
       "totalTop1": 0,
       "countriesTop1": []
     },
