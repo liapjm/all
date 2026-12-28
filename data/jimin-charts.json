@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28/12/2026, 16:01:26 KST",
+  "updatedAt": "28/12/2026, 17:01:14 KST",
   "totalEntries": 48,
   "totalTop1": 1,
   "services": [
@@ -126,7 +126,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 66,
+      "rank": 88,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -136,7 +136,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Mexico",
-      "rank": 134,
+      "rank": 167,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -146,10 +146,10 @@
       "type": "single",
       "service": "Shazam",
       "country": "Japan",
-      "rank": 43,
+      "rank": 40,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+11"
+      "movement24h": "+3"
     },
     {
       "title": "Who",
@@ -216,17 +216,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Uganda",
-      "rank": 25,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-8"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Jordan",
-      "rank": 46,
+      "rank": 21,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-4"
@@ -235,8 +225,28 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
+      "country": "Jordan",
+      "rank": 47,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-5"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Vietnam",
+      "rank": 86,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-76"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
       "country": "Taiwan",
-      "rank": 63,
+      "rank": 99,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -245,31 +255,21 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "country": "Vietnam",
-      "rank": 73,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-63"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
       "country": "Argentina",
-      "rank": 92,
+      "rank": 107,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-56"
+      "movement24h": "-71"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "Shazam",
       "country": "Singapore",
-      "rank": 103,
+      "rank": 136,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-17"
+      "movement24h": "-33"
     },
     {
       "title": "Like Crazy",
@@ -326,10 +326,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Belarus",
-      "rank": 84,
+      "rank": 85,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-21"
+      "movement24h": "-22"
     }
   ],
   "albums": [
@@ -468,10 +468,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 117,
+      "rank": 119,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-16"
     },
     {
       "title": "MUSE",
@@ -695,7 +695,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 66,
+        "rank": 88,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -705,7 +705,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Mexico",
-        "rank": 134,
+        "rank": 167,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -755,17 +755,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Uganda",
-        "rank": 25,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-8"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Jordan",
-        "rank": 46,
+        "rank": 21,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-4"
@@ -774,8 +764,28 @@
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
+        "country": "Jordan",
+        "rank": 47,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-5"
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Vietnam",
+        "rank": 86,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-76"
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
         "country": "Taiwan",
-        "rank": 63,
+        "rank": 99,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -784,21 +794,11 @@
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Vietnam",
-        "rank": 73,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-63"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
         "country": "Argentina",
-        "rank": 92,
+        "rank": 107,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-56"
+        "movement24h": "-71"
       },
       {
         "title": "Like Crazy",
@@ -845,10 +845,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Belarus",
-        "rank": 84,
+        "rank": 85,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-21"
+        "movement24h": "-22"
       },
       {
         "title": "MUSE",
@@ -895,10 +895,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 117,
+        "rank": 119,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-16"
       },
       {
         "title": "MUSE",
@@ -927,20 +927,20 @@
         "type": "single",
         "service": "Shazam",
         "country": "Japan",
-        "rank": 43,
+        "rank": 40,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+11"
+        "movement24h": "+3"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "Shazam",
         "country": "Singapore",
-        "rank": 103,
+        "rank": 136,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-17"
+        "movement24h": "-33"
       }
     ],
     "Deezer": [
