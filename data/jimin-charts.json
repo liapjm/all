@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28/12/2026, 23:01:17 KST",
+  "updatedAt": "29/12/2026, 00:01:09 KST",
   "totalEntries": 43,
   "totalTop1": 1,
   "services": [
@@ -428,20 +428,20 @@
       "type": "album",
       "service": "iTunes",
       "country": "Vietnam",
-      "rank": 185,
+      "rank": 190,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-19"
     },
     {
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 198,
+      "rank": 200,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-17"
+      "movement24h": "-19"
     }
   ],
   "byService": {
@@ -795,20 +795,20 @@
         "type": "album",
         "service": "iTunes",
         "country": "Vietnam",
-        "rank": 185,
+        "rank": 190,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-19"
       },
       {
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 198,
+        "rank": 200,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-17"
+        "movement24h": "-19"
       }
     ],
     "Shazam": [
