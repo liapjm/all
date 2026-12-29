@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29/12/2026, 21:01:27 KST",
+  "updatedAt": "29/12/2026, 22:01:28 KST",
   "totalEntries": 40,
   "totalTop1": 1,
   "services": [
@@ -158,7 +158,7 @@
       "rank": 17,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-3"
     },
     {
       "title": "Christmas Love",
@@ -195,10 +195,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Cape Verde",
-      "rank": 22,
+      "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
+      "movement24h": "+2"
     },
     {
       "title": "Like Crazy",
@@ -235,7 +235,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Brazil",
-      "rank": 180,
+      "rank": 184,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -317,10 +317,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 9,
+      "rank": 13,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+9"
+      "movement24h": "+5"
     },
     {
       "title": "MUSE",
@@ -377,10 +377,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 49,
+      "rank": 50,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+2"
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -410,7 +410,7 @@
       "rank": 158,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-39"
+      "movement24h": "-33"
     }
   ],
   "byService": {
@@ -605,7 +605,7 @@
         "rank": 17,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-3"
       },
       {
         "title": "Christmas Love",
@@ -632,10 +632,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Cape Verde",
-        "rank": 22,
+        "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
+        "movement24h": "+2"
       },
       {
         "title": "Like Crazy",
@@ -672,7 +672,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Brazil",
-        "rank": 180,
+        "rank": 184,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -692,10 +692,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 49,
+        "rank": 50,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+2"
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
@@ -725,7 +725,7 @@
         "rank": 158,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-39"
+        "movement24h": "-33"
       }
     ],
     "Shazam": [
@@ -778,10 +778,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 9,
+        "rank": 13,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+9"
+        "movement24h": "+5"
       },
       {
         "title": "MUSE",
