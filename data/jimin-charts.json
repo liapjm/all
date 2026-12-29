@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29/12/2026, 20:01:21 KST",
+  "updatedAt": "29/12/2026, 21:01:27 KST",
   "totalEntries": 40,
   "totalTop1": 1,
   "services": [
@@ -175,10 +175,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 54,
+      "rank": 55,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-8"
     },
     {
       "title": "Christmas Love",
@@ -407,10 +407,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 156,
+      "rank": 158,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-37"
+      "movement24h": "-39"
     }
   ],
   "byService": {
@@ -622,10 +622,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 54,
+        "rank": 55,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-8"
       },
       {
         "title": "Like Crazy",
@@ -722,10 +722,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 156,
+        "rank": 158,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-37"
+        "movement24h": "-39"
       }
     ],
     "Shazam": [
