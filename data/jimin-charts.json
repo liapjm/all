@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29/12/2026, 09:01:18 KST",
+  "updatedAt": "29/12/2026, 10:01:18 KST",
   "totalEntries": 42,
   "totalTop1": 1,
   "services": [
@@ -88,7 +88,7 @@
       "rank": 29,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "+18"
     },
     {
       "title": "Who",
@@ -168,7 +168,7 @@
       "rank": 25,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-6"
     },
     {
       "title": "Christmas Love",
@@ -178,7 +178,7 @@
       "rank": 50,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-6"
+      "movement24h": "-5"
     },
     {
       "title": "Christmas Love",
@@ -188,7 +188,7 @@
       "rank": 153,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-74"
+      "movement24h": "-71"
     },
     {
       "title": "Christmas Love",
@@ -258,7 +258,7 @@
       "rank": 97,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-19"
+      "movement24h": "-15"
     }
   ],
   "albums": [
@@ -400,7 +400,7 @@
       "rank": 52,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+2"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -430,7 +430,7 @@
       "rank": 140,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-26"
+      "movement24h": "-25"
     }
   ],
   "byService": {
@@ -585,7 +585,7 @@
         "rank": 29,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "+18"
       },
       {
         "title": "Who",
@@ -645,7 +645,7 @@
         "rank": 25,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-6"
       },
       {
         "title": "Christmas Love",
@@ -655,7 +655,7 @@
         "rank": 50,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-6"
+        "movement24h": "-5"
       },
       {
         "title": "Christmas Love",
@@ -665,7 +665,7 @@
         "rank": 153,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-74"
+        "movement24h": "-71"
       },
       {
         "title": "Like Crazy",
@@ -715,7 +715,7 @@
         "rank": 97,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-19"
+        "movement24h": "-15"
       },
       {
         "title": "MUSE",
@@ -735,7 +735,7 @@
         "rank": 52,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+2"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
@@ -765,7 +765,7 @@
         "rank": 140,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-26"
+        "movement24h": "-25"
       }
     ],
     "Shazam": [
