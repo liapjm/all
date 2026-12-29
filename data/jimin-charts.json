@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29/12/2026, 12:01:18 KST",
+  "updatedAt": "29/12/2026, 13:01:11 KST",
   "totalEntries": 41,
   "totalTop1": 1,
   "services": [
@@ -145,10 +145,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Swaziland",
-      "rank": 5,
+      "rank": 6,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -168,14 +168,14 @@
       "rank": 25,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-6"
+      "movement24h": "="
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 51,
+      "rank": 52,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-6"
@@ -185,10 +185,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Argentina",
-      "rank": 155,
+      "rank": 162,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-73"
+      "movement24h": "-75"
     },
     {
       "title": "Christmas Love",
@@ -420,7 +420,7 @@
       "rank": 140,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-25"
+      "movement24h": "-24"
     }
   ],
   "byService": {
@@ -612,10 +612,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Swaziland",
-        "rank": 5,
+        "rank": 6,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -635,14 +635,14 @@
         "rank": 25,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-6"
+        "movement24h": "="
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 51,
+        "rank": 52,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-6"
@@ -652,10 +652,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Argentina",
-        "rank": 155,
+        "rank": 162,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-73"
+        "movement24h": "-75"
       },
       {
         "title": "Like Crazy",
@@ -745,7 +745,7 @@
         "rank": 140,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-25"
+        "movement24h": "-24"
       }
     ],
     "Shazam": [
