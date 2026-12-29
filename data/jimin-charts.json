@@ -1,6 +1,6 @@
 {
-  "updatedAt": "30/12/2026, 00:01:18 KST",
-  "totalEntries": 40,
+  "updatedAt": "30/12/2026, 01:01:19 KST",
+  "totalEntries": 41,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -79,6 +79,16 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Singapore",
+      "rank": 23,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-8"
     },
     {
       "title": "Who",
@@ -168,17 +178,27 @@
       "rank": 24,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 55,
+      "rank": 56,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-8"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Thailand",
+      "rank": 195,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Christmas Love",
@@ -191,54 +211,44 @@
       "movement24h": "+72"
     },
     {
-      "title": "Like Crazy",
+      "title": "Set Me Free, Pt. 2",
       "type": "single",
       "service": "iTunes",
       "country": "Cape Verde",
-      "rank": 19,
+      "rank": 10,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+2"
+      "movement24h": "="
     },
     {
-      "title": "Like Crazy",
+      "title": "Set Me Free, Pt. 2",
       "type": "single",
       "service": "iTunes",
       "country": "Guinea-Bissau",
-      "rank": 23,
+      "rank": 24,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
     },
     {
-      "title": "Like Crazy",
+      "title": "Set Me Free, Pt. 2",
       "type": "single",
       "service": "iTunes",
-      "country": "Niger",
-      "rank": 30,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "="
-    },
-    {
-      "title": "Like Crazy",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Micronesia",
-      "rank": 52,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "="
-    },
-    {
-      "title": "Like Crazy",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Brazil",
-      "rank": 188,
+      "country": "Singapore",
+      "rank": 37,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
+    },
+    {
+      "title": "Set Me Free, Pt. 2",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Micronesia",
+      "rank": 53,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "="
     }
   ],
   "albums": [
@@ -317,10 +327,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 13,
+      "rank": 16,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+7"
+      "movement24h": "+4"
     },
     {
       "title": "MUSE",
@@ -407,10 +417,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 163,
+      "rank": 164,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-38"
+      "movement24h": "-37"
     }
   ],
   "byService": {
@@ -561,6 +571,16 @@
         "title": "Who",
         "type": "single",
         "service": "iTunes",
+        "country": "Singapore",
+        "rank": 23,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-8"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "iTunes",
         "country": "Gambia",
         "rank": 52,
         "isTop1": false,
@@ -615,67 +635,67 @@
         "rank": 24,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 55,
+        "rank": 56,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-8"
       },
       {
-        "title": "Like Crazy",
+        "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Cape Verde",
-        "rank": 19,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "+2"
-      },
-      {
-        "title": "Like Crazy",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Guinea-Bissau",
-        "rank": 23,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "="
-      },
-      {
-        "title": "Like Crazy",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Niger",
-        "rank": 30,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "="
-      },
-      {
-        "title": "Like Crazy",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Micronesia",
-        "rank": 52,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "="
-      },
-      {
-        "title": "Like Crazy",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Brazil",
-        "rank": 188,
+        "country": "Thailand",
+        "rank": 195,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
+      },
+      {
+        "title": "Set Me Free, Pt. 2",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Cape Verde",
+        "rank": 10,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "="
+      },
+      {
+        "title": "Set Me Free, Pt. 2",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Guinea-Bissau",
+        "rank": 24,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "="
+      },
+      {
+        "title": "Set Me Free, Pt. 2",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Singapore",
+        "rank": 37,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "Set Me Free, Pt. 2",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Micronesia",
+        "rank": 53,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "="
       },
       {
         "title": "MUSE",
@@ -722,10 +742,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 163,
+        "rank": 164,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-38"
+        "movement24h": "-37"
       }
     ],
     "Shazam": [
@@ -778,10 +798,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 13,
+        "rank": 16,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+7"
+        "movement24h": "+4"
       },
       {
         "title": "MUSE",
@@ -848,7 +868,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 2,
+      "totalEntries": 3,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -864,7 +884,7 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 6,
+      "totalEntries": 7,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -877,10 +897,10 @@
       "countriesTop1": []
     },
     {
-      "title": "Like Crazy",
+      "title": "Set Me Free, Pt. 2",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 5,
+      "totalEntries": 4,
       "totalTop1": 0,
       "countriesTop1": []
     },
