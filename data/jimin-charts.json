@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29/12/2026, 13:01:11 KST",
+  "updatedAt": "29/12/2026, 14:01:16 KST",
   "totalEntries": 41,
   "totalTop1": 1,
   "services": [
@@ -330,7 +330,7 @@
       "rank": 20,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -801,7 +801,7 @@
         "rank": 20,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
