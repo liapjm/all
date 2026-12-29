@@ -1,6 +1,6 @@
 {
-  "updatedAt": "30/12/2026, 02:01:19 KST",
-  "totalEntries": 41,
+  "updatedAt": "30/12/2026, 03:01:22 KST",
+  "totalEntries": 40,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -85,10 +85,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 23,
+      "rank": 24,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-8"
+      "movement24h": "-9"
     },
     {
       "title": "Who",
@@ -193,16 +193,6 @@
     {
       "title": "Christmas Love",
       "type": "single",
-      "service": "iTunes",
-      "country": "Thailand",
-      "rank": 195,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
       "service": "Deezer",
       "country": "Argentina",
       "rank": 5,
@@ -235,7 +225,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 37,
+      "rank": 40,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -417,10 +407,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 164,
+      "rank": 166,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-37"
+      "movement24h": "-39"
     }
   ],
   "byService": {
@@ -572,10 +562,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 23,
+        "rank": 24,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-8"
+        "movement24h": "-9"
       },
       {
         "title": "Who",
@@ -648,16 +638,6 @@
         "movement24h": "-8"
       },
       {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Thailand",
-        "rank": 195,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
         "title": "Set Me Free, Pt. 2",
         "type": "single",
         "service": "iTunes",
@@ -682,7 +662,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 37,
+        "rank": 40,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -742,10 +722,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 164,
+        "rank": 166,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-37"
+        "movement24h": "-39"
       }
     ],
     "Shazam": [
@@ -884,7 +864,7 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 7,
+      "totalEntries": 6,
       "totalTop1": 0,
       "countriesTop1": []
     },
