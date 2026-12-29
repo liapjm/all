@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30/12/2026, 06:01:07 KST",
+  "updatedAt": "30/12/2026, 07:01:11 KST",
   "totalEntries": 40,
   "totalTop1": 1,
   "services": [
@@ -95,10 +95,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 29,
+      "rank": 34,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-5"
     },
     {
       "title": "Who",
@@ -168,7 +168,7 @@
       "rank": 8,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-3"
     },
     {
       "title": "Christmas Love",
@@ -178,7 +178,7 @@
       "rank": 18,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
@@ -198,7 +198,7 @@
       "rank": 57,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-8"
+      "movement24h": "-7"
     },
     {
       "title": "Christmas Love",
@@ -218,7 +218,7 @@
       "rank": 10,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+1"
     },
     {
       "title": "Set Me Free, Pt. 2",
@@ -234,21 +234,21 @@
       "title": "Set Me Free, Pt. 2",
       "type": "single",
       "service": "iTunes",
-      "country": "Singapore",
-      "rank": 44,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Set Me Free, Pt. 2",
-      "type": "single",
-      "service": "iTunes",
       "country": "Micronesia",
       "rank": 53,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "Set Me Free, Pt. 2",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Singapore",
+      "rank": 53,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     }
   ],
   "albums": [
@@ -330,7 +330,7 @@
       "rank": 18,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -572,10 +572,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 29,
+        "rank": 34,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-5"
       },
       {
         "title": "Who",
@@ -615,7 +615,7 @@
         "rank": 8,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-3"
       },
       {
         "title": "Christmas Love",
@@ -625,7 +625,7 @@
         "rank": 18,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
@@ -645,7 +645,7 @@
         "rank": 57,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-8"
+        "movement24h": "-7"
       },
       {
         "title": "Set Me Free, Pt. 2",
@@ -655,7 +655,7 @@
         "rank": 10,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+1"
       },
       {
         "title": "Set Me Free, Pt. 2",
@@ -671,21 +671,21 @@
         "title": "Set Me Free, Pt. 2",
         "type": "single",
         "service": "iTunes",
-        "country": "Singapore",
-        "rank": 44,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "Set Me Free, Pt. 2",
-        "type": "single",
-        "service": "iTunes",
         "country": "Micronesia",
         "rank": 53,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
+      },
+      {
+        "title": "Set Me Free, Pt. 2",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Singapore",
+        "rank": 53,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -791,7 +791,7 @@
         "rank": 18,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
