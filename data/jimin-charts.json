@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29/12/2026, 08:01:08 KST",
+  "updatedAt": "29/12/2026, 09:01:18 KST",
   "totalEntries": 42,
   "totalTop1": 1,
   "services": [
@@ -185,10 +185,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Argentina",
-      "rank": 138,
+      "rank": 153,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-59"
+      "movement24h": "-74"
     },
     {
       "title": "Christmas Love",
@@ -255,10 +255,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Belarus",
-      "rank": 92,
+      "rank": 97,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-19"
     }
   ],
   "albums": [
@@ -337,10 +337,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 19,
+      "rank": 20,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -427,10 +427,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 139,
+      "rank": 140,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-25"
+      "movement24h": "-26"
     }
   ],
   "byService": {
@@ -662,10 +662,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Argentina",
-        "rank": 138,
+        "rank": 153,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-59"
+        "movement24h": "-74"
       },
       {
         "title": "Like Crazy",
@@ -712,10 +712,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Belarus",
-        "rank": 92,
+        "rank": 97,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-19"
       },
       {
         "title": "MUSE",
@@ -762,10 +762,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 139,
+        "rank": 140,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-25"
+        "movement24h": "-26"
       }
     ],
     "Shazam": [
@@ -818,10 +818,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 19,
+        "rank": 20,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
