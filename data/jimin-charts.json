@@ -1,6 +1,6 @@
 {
-  "updatedAt": "31/12/2026, 02:01:27 KST",
-  "totalEntries": 41,
+  "updatedAt": "31/12/2026, 03:01:16 KST",
+  "totalEntries": 40,
   "totalTop1": 2,
   "services": [
     "Apple  Music",
@@ -95,7 +95,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 118,
+      "rank": 160,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -235,7 +235,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 65,
+      "rank": 76,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -401,16 +401,6 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "iTunes",
-      "country": "Germany",
-      "rank": 179,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
     },
     {
       "title": "MUSE",
@@ -582,7 +572,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 118,
+        "rank": 160,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -692,7 +682,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 65,
+        "rank": 76,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -736,16 +726,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "iTunes",
-        "country": "Germany",
-        "rank": 179,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -934,7 +914,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 6,
+      "totalEntries": 5,
       "totalTop1": 0,
       "countriesTop1": []
     }
