@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30/12/2026, 18:01:18 KST",
+  "updatedAt": "30/12/2026, 19:01:32 KST",
   "totalEntries": 41,
   "totalTop1": 2,
   "services": [
@@ -128,7 +128,7 @@
       "rank": 1,
       "isTop1": true,
       "movementLive": null,
-      "movement24h": "+2"
+      "movement24h": "="
     },
     {
       "title": "Christmas Love",
@@ -198,7 +198,7 @@
       "rank": 5,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+72"
+      "movement24h": "="
     },
     {
       "title": "Closer Than This",
@@ -215,7 +215,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 29,
+      "rank": 38,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -245,10 +245,10 @@
       "type": "single",
       "service": "Deezer",
       "country": "Argentina",
-      "rank": 4,
+      "rank": 3,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+30"
+      "movement24h": "+1"
     }
   ],
   "albums": [
@@ -330,7 +330,7 @@
       "rank": 10,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+1"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -417,10 +417,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 175,
+      "rank": 182,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-22"
+      "movement24h": "-26"
     }
   ],
   "byService": {
@@ -662,7 +662,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 29,
+        "rank": 38,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -742,10 +742,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 175,
+        "rank": 182,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-22"
+        "movement24h": "-26"
       }
     ],
     "Shazam": [
@@ -779,7 +779,7 @@
         "rank": 1,
         "isTop1": true,
         "movementLive": null,
-        "movement24h": "+2"
+        "movement24h": "="
       },
       {
         "title": "Christmas Love",
@@ -789,17 +789,17 @@
         "rank": 5,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+72"
+        "movement24h": "="
       },
       {
         "title": "Closer Than This",
         "type": "single",
         "service": "Deezer",
         "country": "Argentina",
-        "rank": 4,
+        "rank": 3,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+30"
+        "movement24h": "+1"
       }
     ],
     "Apple  Music": [
@@ -811,7 +811,7 @@
         "rank": 10,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+1"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
