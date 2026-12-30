@@ -1,6 +1,6 @@
 {
-  "updatedAt": "30/12/2026, 15:08:04 KST",
-  "totalEntries": 40,
+  "updatedAt": "30/12/2026, 16:01:14 KST",
+  "totalEntries": 41,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -94,16 +94,6 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "country": "Singapore",
-      "rank": 42,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-12"
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "iTunes",
       "country": "Gambia",
       "rank": 52,
       "isTop1": false,
@@ -158,7 +148,7 @@
       "rank": 4,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "="
     },
     {
       "title": "Christmas Love",
@@ -178,17 +168,17 @@
       "rank": 25,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Antigua and Barbuda",
-      "rank": 31,
+      "rank": 32,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-15"
     },
     {
       "title": "Christmas Love",
@@ -198,7 +188,7 @@
       "rank": 61,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-9"
+      "movement24h": "-7"
     },
     {
       "title": "Christmas Love",
@@ -211,44 +201,54 @@
       "movement24h": "+72"
     },
     {
-      "title": "Set Me Free, Pt. 2",
+      "title": "Closer Than This",
       "type": "single",
       "service": "iTunes",
-      "country": "Cape Verde",
-      "rank": 10,
+      "country": "Philippines",
+      "rank": 14,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+1"
+      "movement24h": "NE"
     },
     {
-      "title": "Set Me Free, Pt. 2",
+      "title": "Closer Than This",
       "type": "single",
       "service": "iTunes",
       "country": "Guinea-Bissau",
-      "rank": 20,
+      "rank": 15,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "+4"
     },
     {
-      "title": "Set Me Free, Pt. 2",
+      "title": "Closer Than This",
       "type": "single",
       "service": "iTunes",
       "country": "Micronesia",
-      "rank": 53,
+      "rank": 46,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
     },
     {
-      "title": "Set Me Free, Pt. 2",
+      "title": "Closer Than This",
       "type": "single",
       "service": "iTunes",
-      "country": "Singapore",
-      "rank": 67,
+      "country": "Gambia",
+      "rank": 55,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "="
+    },
+    {
+      "title": "Closer Than This",
+      "type": "single",
+      "service": "Deezer",
+      "country": "Argentina",
+      "rank": 4,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "+30"
     }
   ],
   "albums": [
@@ -330,7 +330,7 @@
       "rank": 14,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+6"
+      "movement24h": "-3"
     },
     {
       "title": "MUSE",
@@ -386,6 +386,16 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
+      "country": "Germany",
+      "rank": 63,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "iTunes",
       "country": "Nepal",
       "rank": 65,
       "isTop1": false,
@@ -410,7 +420,7 @@
       "rank": 172,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-32"
+      "movement24h": "-19"
     }
   ],
   "byService": {
@@ -571,16 +581,6 @@
         "title": "Who",
         "type": "single",
         "service": "iTunes",
-        "country": "Singapore",
-        "rank": 42,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-12"
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "iTunes",
         "country": "Gambia",
         "rank": 52,
         "isTop1": false,
@@ -605,7 +605,7 @@
         "rank": 4,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "="
       },
       {
         "title": "Christmas Love",
@@ -625,17 +625,17 @@
         "rank": 25,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Antigua and Barbuda",
-        "rank": 31,
+        "rank": 32,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-15"
       },
       {
         "title": "Christmas Love",
@@ -645,47 +645,47 @@
         "rank": 61,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-9"
+        "movement24h": "-7"
       },
       {
-        "title": "Set Me Free, Pt. 2",
+        "title": "Closer Than This",
         "type": "single",
         "service": "iTunes",
-        "country": "Cape Verde",
-        "rank": 10,
+        "country": "Philippines",
+        "rank": 14,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+1"
+        "movement24h": "NE"
       },
       {
-        "title": "Set Me Free, Pt. 2",
+        "title": "Closer Than This",
         "type": "single",
         "service": "iTunes",
         "country": "Guinea-Bissau",
-        "rank": 20,
+        "rank": 15,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "+4"
       },
       {
-        "title": "Set Me Free, Pt. 2",
+        "title": "Closer Than This",
         "type": "single",
         "service": "iTunes",
         "country": "Micronesia",
-        "rank": 53,
+        "rank": 46,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
       },
       {
-        "title": "Set Me Free, Pt. 2",
+        "title": "Closer Than This",
         "type": "single",
         "service": "iTunes",
-        "country": "Singapore",
-        "rank": 67,
+        "country": "Gambia",
+        "rank": 55,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "="
       },
       {
         "title": "MUSE",
@@ -706,6 +706,16 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-4"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "iTunes",
+        "country": "Germany",
+        "rank": 63,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -735,7 +745,7 @@
         "rank": 172,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-32"
+        "movement24h": "-19"
       }
     ],
     "Shazam": [
@@ -780,6 +790,16 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "+72"
+      },
+      {
+        "title": "Closer Than This",
+        "type": "single",
+        "service": "Deezer",
+        "country": "Argentina",
+        "rank": 4,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "+30"
       }
     ],
     "Apple  Music": [
@@ -791,7 +811,7 @@
         "rank": 14,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+6"
+        "movement24h": "-3"
       },
       {
         "title": "MUSE",
@@ -848,7 +868,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 3,
+      "totalEntries": 2,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -877,10 +897,18 @@
       "countriesTop1": []
     },
     {
-      "title": "Set Me Free, Pt. 2",
+      "title": "Closer Than This",
       "type": "single",
       "service": "iTunes",
       "totalEntries": 4,
+      "totalTop1": 0,
+      "countriesTop1": []
+    },
+    {
+      "title": "Closer Than This",
+      "type": "single",
+      "service": "Deezer",
+      "totalEntries": 1,
       "totalTop1": 0,
       "countriesTop1": []
     },
@@ -904,7 +932,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 5,
+      "totalEntries": 6,
       "totalTop1": 0,
       "countriesTop1": []
     }
