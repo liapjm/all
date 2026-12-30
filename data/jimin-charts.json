@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30/12/2026, 17:01:19 KST",
+  "updatedAt": "30/12/2026, 18:01:18 KST",
   "totalEntries": 41,
   "totalTop1": 2,
   "services": [
@@ -327,10 +327,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 14,
+      "rank": 10,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -386,21 +386,21 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "country": "Germany",
-      "rank": 63,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "iTunes",
       "country": "Nepal",
       "rank": 65,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "iTunes",
+      "country": "Germany",
+      "rank": 71,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "MUSE",
@@ -711,21 +711,21 @@
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
-        "country": "Germany",
-        "rank": 63,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "iTunes",
         "country": "Nepal",
         "rank": 65,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "iTunes",
+        "country": "Germany",
+        "rank": 71,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -808,10 +808,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 14,
+        "rank": 10,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
