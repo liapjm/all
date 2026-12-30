@@ -1,6 +1,6 @@
 {
-  "updatedAt": "30/12/2026, 19:01:32 KST",
-  "totalEntries": 41,
+  "updatedAt": "30/12/2026, 20:01:26 KST",
+  "totalEntries": 40,
   "totalTop1": 2,
   "services": [
     "Apple  Music",
@@ -109,16 +109,6 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "+4"
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "Shazam",
-      "country": "Singapore",
-      "rank": 182,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
     },
     {
       "title": "Who",
@@ -397,7 +387,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Germany",
-      "rank": 71,
+      "rank": 82,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -417,10 +407,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 182,
+      "rank": 191,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-26"
+      "movement24h": "-35"
     }
   ],
   "byService": {
@@ -722,7 +712,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Germany",
-        "rank": 71,
+        "rank": 82,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -742,10 +732,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 182,
+        "rank": 191,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-26"
+        "movement24h": "-35"
       }
     ],
     "Shazam": [
@@ -758,16 +748,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "+4"
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "Shazam",
-        "country": "Singapore",
-        "rank": 182,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
       }
     ],
     "Deezer": [
@@ -886,7 +866,7 @@
       "title": "Who",
       "type": "single",
       "service": "Shazam",
-      "totalEntries": 2,
+      "totalEntries": 1,
       "totalTop1": 0,
       "countriesTop1": []
     },
