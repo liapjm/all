@@ -1,7 +1,7 @@
 {
-  "updatedAt": "30/12/2026, 16:01:14 KST",
+  "updatedAt": "30/12/2026, 17:01:19 KST",
   "totalEntries": 41,
-  "totalTop1": 1,
+  "totalTop1": 2,
   "services": [
     "Apple  Music",
     "Deezer",
@@ -105,10 +105,10 @@
       "type": "single",
       "service": "Shazam",
       "country": "Japan",
-      "rank": 37,
+      "rank": 33,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+3"
+      "movement24h": "+4"
     },
     {
       "title": "Who",
@@ -134,18 +134,18 @@
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "country": "Niger",
-      "rank": 2,
-      "isTop1": false,
+      "country": "Gambia",
+      "rank": 1,
+      "isTop1": true,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+3"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
-      "country": "Gambia",
-      "rank": 4,
+      "country": "Niger",
+      "rank": 2,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
@@ -165,10 +165,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Uganda",
-      "rank": 25,
+      "rank": 31,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
+      "movement24h": "-7"
     },
     {
       "title": "Christmas Love",
@@ -204,21 +204,21 @@
       "title": "Closer Than This",
       "type": "single",
       "service": "iTunes",
-      "country": "Philippines",
-      "rank": 14,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Closer Than This",
-      "type": "single",
-      "service": "iTunes",
       "country": "Guinea-Bissau",
       "rank": 15,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "+4"
+    },
+    {
+      "title": "Closer Than This",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Philippines",
+      "rank": 29,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Closer Than This",
@@ -417,10 +417,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Philippines",
-      "rank": 172,
+      "rank": 175,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-19"
+      "movement24h": "-22"
     }
   ],
   "byService": {
@@ -591,18 +591,18 @@
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Niger",
-        "rank": 2,
-        "isTop1": false,
+        "country": "Gambia",
+        "rank": 1,
+        "isTop1": true,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+3"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
-        "country": "Gambia",
-        "rank": 4,
+        "country": "Niger",
+        "rank": 2,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
@@ -622,10 +622,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Uganda",
-        "rank": 25,
+        "rank": 31,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
+        "movement24h": "-7"
       },
       {
         "title": "Christmas Love",
@@ -651,21 +651,21 @@
         "title": "Closer Than This",
         "type": "single",
         "service": "iTunes",
-        "country": "Philippines",
-        "rank": 14,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "Closer Than This",
-        "type": "single",
-        "service": "iTunes",
         "country": "Guinea-Bissau",
         "rank": 15,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "+4"
+      },
+      {
+        "title": "Closer Than This",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Philippines",
+        "rank": 29,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "Closer Than This",
@@ -742,10 +742,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Philippines",
-        "rank": 172,
+        "rank": 175,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-19"
+        "movement24h": "-22"
       }
     ],
     "Shazam": [
@@ -754,10 +754,10 @@
         "type": "single",
         "service": "Shazam",
         "country": "Japan",
-        "rank": 37,
+        "rank": 33,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+3"
+        "movement24h": "+4"
       },
       {
         "title": "Who",
@@ -857,6 +857,16 @@
       ]
     },
     {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "totalEntries": 6,
+      "totalTop1": 1,
+      "countriesTop1": [
+        "Gambia"
+      ]
+    },
+    {
       "title": "Who",
       "type": "single",
       "service": "Spotify",
@@ -877,14 +887,6 @@
       "type": "single",
       "service": "Shazam",
       "totalEntries": 2,
-      "totalTop1": 0,
-      "countriesTop1": []
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "totalEntries": 6,
       "totalTop1": 0,
       "countriesTop1": []
     },
