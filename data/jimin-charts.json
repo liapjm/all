@@ -1,9 +1,9 @@
 {
-  "updatedAt": "31/12/2026, 06:01:38 KST",
-  "totalEntries": 41,
+  "updatedAt": "31/12/2026, 07:01:19 KST",
+  "totalEntries": 40,
   "totalTop1": 2,
   "services": [
-    "Apple Music",
+    "Apple  Music",
     "Deezer",
     "Shazam",
     "Spotify",
@@ -105,7 +105,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Malaysia",
-      "rank": 24,
+      "rank": 29,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -195,7 +195,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 66,
+      "rank": 67,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-10"
@@ -335,17 +335,17 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "country": "Russia",
       "rank": 21,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-2"
     },
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "country": "Costa Rica",
       "rank": 90,
       "isTop1": false,
@@ -355,7 +355,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "country": "Venezuela",
       "rank": 97,
       "isTop1": false,
@@ -365,7 +365,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "country": "Bhutan",
       "rank": 104,
       "isTop1": false,
@@ -411,16 +411,6 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "iTunes",
-      "country": "Philippines",
-      "rank": 199,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-32"
     }
   ],
   "byService": {
@@ -602,7 +592,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Malaysia",
-        "rank": 24,
+        "rank": 29,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -672,7 +662,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 66,
+        "rank": 67,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-10"
@@ -756,16 +746,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "iTunes",
-        "country": "Philippines",
-        "rank": 199,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-32"
       }
     ],
     "Shazam": [
@@ -802,21 +782,21 @@
         "movement24h": "="
       }
     ],
-    "Apple Music": [
+    "Apple  Music": [
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple Music",
+        "service": "Apple  Music",
         "country": "Russia",
         "rank": 21,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-2"
       },
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple Music",
+        "service": "Apple  Music",
         "country": "Costa Rica",
         "rank": 90,
         "isTop1": false,
@@ -826,7 +806,7 @@
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple Music",
+        "service": "Apple  Music",
         "country": "Venezuela",
         "rank": 97,
         "isTop1": false,
@@ -836,7 +816,7 @@
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple Music",
+        "service": "Apple  Music",
         "country": "Bhutan",
         "rank": 104,
         "isTop1": false,
@@ -925,7 +905,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple Music",
+      "service": "Apple  Music",
       "totalEntries": 4,
       "totalTop1": 0,
       "countriesTop1": []
@@ -934,7 +914,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 5,
+      "totalEntries": 4,
       "totalTop1": 0,
       "countriesTop1": []
     }
