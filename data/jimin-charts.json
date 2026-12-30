@@ -1,9 +1,9 @@
 {
-  "updatedAt": "31/12/2026, 05:03:54 KST",
+  "updatedAt": "31/12/2026, 06:01:38 KST",
   "totalEntries": 41,
   "totalTop1": 2,
   "services": [
-    "Apple  Music",
+    "Apple Music",
     "Deezer",
     "Shazam",
     "Spotify",
@@ -335,7 +335,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "country": "Russia",
       "rank": 21,
       "isTop1": false,
@@ -345,7 +345,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "country": "Costa Rica",
       "rank": 90,
       "isTop1": false,
@@ -355,7 +355,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "country": "Venezuela",
       "rank": 97,
       "isTop1": false,
@@ -365,7 +365,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "country": "Bhutan",
       "rank": 104,
       "isTop1": false,
@@ -802,11 +802,11 @@
         "movement24h": "="
       }
     ],
-    "Apple  Music": [
+    "Apple Music": [
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple  Music",
+        "service": "Apple Music",
         "country": "Russia",
         "rank": 21,
         "isTop1": false,
@@ -816,7 +816,7 @@
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple  Music",
+        "service": "Apple Music",
         "country": "Costa Rica",
         "rank": 90,
         "isTop1": false,
@@ -826,7 +826,7 @@
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple  Music",
+        "service": "Apple Music",
         "country": "Venezuela",
         "rank": 97,
         "isTop1": false,
@@ -836,7 +836,7 @@
       {
         "title": "MUSE",
         "type": "album",
-        "service": "Apple  Music",
+        "service": "Apple Music",
         "country": "Bhutan",
         "rank": 104,
         "isTop1": false,
@@ -925,7 +925,7 @@
     {
       "title": "MUSE",
       "type": "album",
-      "service": "Apple  Music",
+      "service": "Apple Music",
       "totalEntries": 4,
       "totalTop1": 0,
       "countriesTop1": []
