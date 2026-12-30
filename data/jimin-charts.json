@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30/12/2026, 12:01:07 KST",
+  "updatedAt": "30/12/2026, 13:01:34 KST",
   "totalEntries": 40,
   "totalTop1": 1,
   "services": [
@@ -95,10 +95,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 35,
+      "rank": 36,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-5"
+      "movement24h": "-6"
     },
     {
       "title": "Who",
@@ -168,7 +168,7 @@
       "rank": 8,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -195,7 +195,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 60,
+      "rank": 61,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-9"
@@ -245,7 +245,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Singapore",
-      "rank": 59,
+      "rank": 61,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -572,10 +572,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 35,
+        "rank": 36,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-5"
+        "movement24h": "-6"
       },
       {
         "title": "Who",
@@ -615,7 +615,7 @@
         "rank": 8,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -642,7 +642,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 60,
+        "rank": 61,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-9"
@@ -682,7 +682,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Singapore",
-        "rank": 59,
+        "rank": 61,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
