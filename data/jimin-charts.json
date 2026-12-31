@@ -1,5 +1,5 @@
 {
-  "updatedAt": "31/12/2026, 09:01:16 KST",
+  "updatedAt": "31/12/2026, 10:01:18 KST",
   "totalEntries": 40,
   "totalTop1": 2,
   "services": [
@@ -98,7 +98,7 @@
       "rank": 13,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+4"
+      "movement24h": "="
     },
     {
       "title": "Who",
@@ -178,7 +178,7 @@
       "rank": 32,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-14"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -188,7 +188,7 @@
       "rank": 33,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-9"
+      "movement24h": "-8"
     },
     {
       "title": "Christmas Love",
@@ -198,7 +198,7 @@
       "rank": 68,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-11"
+      "movement24h": "-8"
     },
     {
       "title": "Christmas Love",
@@ -238,7 +238,7 @@
       "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+4"
+      "movement24h": "="
     },
     {
       "title": "Like Crazy",
@@ -390,7 +390,7 @@
       "rank": 54,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -585,7 +585,7 @@
         "rank": 13,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+4"
+        "movement24h": "="
       },
       {
         "title": "Who",
@@ -645,7 +645,7 @@
         "rank": 32,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-14"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -655,7 +655,7 @@
         "rank": 33,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-9"
+        "movement24h": "-8"
       },
       {
         "title": "Christmas Love",
@@ -665,7 +665,7 @@
         "rank": 68,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-11"
+        "movement24h": "-8"
       },
       {
         "title": "Like Crazy",
@@ -685,7 +685,7 @@
         "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+4"
+        "movement24h": "="
       },
       {
         "title": "Like Crazy",
@@ -725,7 +725,7 @@
         "rank": 54,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
