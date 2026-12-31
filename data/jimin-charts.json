@@ -1,5 +1,5 @@
 {
-  "updatedAt": "31/12/2026, 16:01:18 KST",
+  "updatedAt": "31/12/2026, 17:01:05 KST",
   "totalEntries": 40,
   "totalTop1": 2,
   "services": [
@@ -104,16 +104,6 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "country": "Malaysia",
-      "rank": 49,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "iTunes",
       "country": "Gambia",
       "rank": 52,
       "isTop1": false,
@@ -123,12 +113,22 @@
     {
       "title": "Who",
       "type": "single",
-      "service": "Shazam",
-      "country": "Japan",
-      "rank": 33,
+      "service": "iTunes",
+      "country": "Malaysia",
+      "rank": 104,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+4"
+      "movement24h": "NE"
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "Shazam",
+      "country": "Japan",
+      "rank": 34,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-1"
     },
     {
       "title": "Who",
@@ -591,21 +591,21 @@
         "title": "Who",
         "type": "single",
         "service": "iTunes",
-        "country": "Malaysia",
-        "rank": 49,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "iTunes",
         "country": "Gambia",
         "rank": 52,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Malaysia",
+        "rank": 104,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "Christmas Love",
@@ -754,10 +754,10 @@
         "type": "single",
         "service": "Shazam",
         "country": "Japan",
-        "rank": 33,
+        "rank": 34,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+4"
+        "movement24h": "-1"
       }
     ],
     "Deezer": [
