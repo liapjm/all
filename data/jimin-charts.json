@@ -1,5 +1,5 @@
 {
-  "updatedAt": "31/12/2026, 15:01:26 KST",
+  "updatedAt": "31/12/2026, 16:01:18 KST",
   "totalEntries": 40,
   "totalTop1": 2,
   "services": [
@@ -148,7 +148,7 @@
       "rank": 1,
       "isTop1": true,
       "movementLive": null,
-      "movement24h": "+3"
+      "movement24h": "="
     },
     {
       "title": "Christmas Love",
@@ -165,10 +165,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Swaziland",
-      "rank": 13,
+      "rank": 15,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-5"
+      "movement24h": "-7"
     },
     {
       "title": "Christmas Love",
@@ -178,7 +178,7 @@
       "rank": 33,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
@@ -188,7 +188,7 @@
       "rank": 35,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-10"
+      "movement24h": "-4"
     },
     {
       "title": "Christmas Love",
@@ -340,7 +340,7 @@
       "rank": 23,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-9"
     },
     {
       "title": "MUSE",
@@ -615,7 +615,7 @@
         "rank": 1,
         "isTop1": true,
         "movementLive": null,
-        "movement24h": "+3"
+        "movement24h": "="
       },
       {
         "title": "Christmas Love",
@@ -632,10 +632,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Swaziland",
-        "rank": 13,
+        "rank": 15,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-5"
+        "movement24h": "-7"
       },
       {
         "title": "Christmas Love",
@@ -645,7 +645,7 @@
         "rank": 33,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
@@ -655,7 +655,7 @@
         "rank": 35,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-10"
+        "movement24h": "-4"
       },
       {
         "title": "Christmas Love",
@@ -791,7 +791,7 @@
         "rank": 23,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-9"
       },
       {
         "title": "MUSE",
