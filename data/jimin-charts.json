@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/01/2027, 01:01:24 KST",
+  "updatedAt": "01/01/2027, 02:01:21 KST",
   "totalEntries": 39,
   "totalTop1": 1,
   "services": [
@@ -158,7 +158,7 @@
       "rank": 15,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -175,20 +175,20 @@
       "type": "single",
       "service": "iTunes",
       "country": "Uganda",
-      "rank": 37,
+      "rank": 42,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-5"
+      "movement24h": "-9"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "iTunes",
       "country": "Jordan",
-      "rank": 78,
+      "rank": 80,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-16"
+      "movement24h": "-14"
     },
     {
       "title": "Christmas Love",
@@ -327,10 +327,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 18,
+      "rank": 21,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -615,7 +615,7 @@
         "rank": 15,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -632,20 +632,20 @@
         "type": "single",
         "service": "iTunes",
         "country": "Uganda",
-        "rank": 37,
+        "rank": 42,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-5"
+        "movement24h": "-9"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "iTunes",
         "country": "Jordan",
-        "rank": 78,
+        "rank": 80,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-16"
+        "movement24h": "-14"
       },
       {
         "title": "Like Crazy",
@@ -768,10 +768,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 18,
+        "rank": 21,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
