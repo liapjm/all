@@ -1,6 +1,6 @@
 {
-  "updatedAt": "01/01/2027, 22:01:11 KST",
-  "totalEntries": 37,
+  "updatedAt": "01/01/2027, 23:01:14 KST",
+  "totalEntries": 38,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -76,6 +76,16 @@
       "service": "Spotify",
       "country": "Paraguay",
       "rank": 134,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Romania",
+      "rank": 11,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -317,10 +327,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 33,
+      "rank": 35,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-12"
+      "movement24h": "-14"
     },
     {
       "title": "MUSE",
@@ -541,6 +551,16 @@
         "title": "Who",
         "type": "single",
         "service": "iTunes",
+        "country": "Romania",
+        "rank": 11,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "iTunes",
         "country": "Guinea-Bissau",
         "rank": 13,
         "isTop1": false,
@@ -748,10 +768,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 33,
+        "rank": 35,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-12"
+        "movement24h": "-14"
       },
       {
         "title": "MUSE",
@@ -788,7 +808,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 2,
+      "totalEntries": 3,
       "totalTop1": 0,
       "countriesTop1": []
     },
