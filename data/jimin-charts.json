@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/01/2027, 10:01:28 KST",
+  "updatedAt": "01/01/2027, 11:01:16 KST",
   "totalEntries": 36,
   "totalTop1": 1,
   "services": [
@@ -165,10 +165,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Uganda",
-      "rank": 58,
+      "rank": 60,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-23"
+      "movement24h": "-25"
     },
     {
       "title": "Christmas Love",
@@ -317,10 +317,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 31,
+      "rank": 34,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-4"
+      "movement24h": "-5"
     },
     {
       "title": "MUSE",
@@ -357,10 +357,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Nepal",
-      "rank": 65,
+      "rank": 64,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -592,10 +592,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Uganda",
-        "rank": 58,
+        "rank": 60,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-23"
+        "movement24h": "-25"
       },
       {
         "title": "Christmas Love",
@@ -672,10 +672,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Nepal",
-        "rank": 65,
+        "rank": 64,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
@@ -728,10 +728,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 31,
+        "rank": 34,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-4"
+        "movement24h": "-5"
       },
       {
         "title": "MUSE",
