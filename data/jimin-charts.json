@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/01/2027, 08:01:01 KST",
+  "updatedAt": "01/01/2027, 09:01:19 KST",
   "totalEntries": 36,
   "totalTop1": 1,
   "services": [
@@ -165,10 +165,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Uganda",
-      "rank": 56,
+      "rank": 58,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-23"
+      "movement24h": "-25"
     },
     {
       "title": "Christmas Love",
@@ -592,10 +592,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Uganda",
-        "rank": 56,
+        "rank": 58,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-23"
+        "movement24h": "-25"
       },
       {
         "title": "Christmas Love",
