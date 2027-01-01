@@ -1,6 +1,6 @@
 {
-  "updatedAt": "01/01/2027, 21:01:14 KST",
-  "totalEntries": 36,
+  "updatedAt": "01/01/2027, 22:01:11 KST",
+  "totalEntries": 37,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -178,7 +178,7 @@
       "rank": 59,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-23"
+      "movement24h": "-22"
     },
     {
       "title": "Christmas Love",
@@ -320,7 +320,7 @@
       "rank": 33,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-15"
+      "movement24h": "-12"
     },
     {
       "title": "MUSE",
@@ -331,6 +331,16 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "+33"
+    },
+    {
+      "title": "MUSE",
+      "type": "album",
+      "service": "iTunes",
+      "country": "Taiwan",
+      "rank": 27,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "MUSE",
@@ -595,7 +605,7 @@
         "rank": 59,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-23"
+        "movement24h": "-22"
       },
       {
         "title": "Like Crazy",
@@ -636,6 +646,16 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-1"
+      },
+      {
+        "title": "MUSE",
+        "type": "album",
+        "service": "iTunes",
+        "country": "Taiwan",
+        "rank": 27,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -731,7 +751,7 @@
         "rank": 33,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-15"
+        "movement24h": "-12"
       },
       {
         "title": "MUSE",
@@ -832,7 +852,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 4,
+      "totalEntries": 5,
       "totalTop1": 0,
       "countriesTop1": []
     }
