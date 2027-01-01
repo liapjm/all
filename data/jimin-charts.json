@@ -1,6 +1,6 @@
 {
-  "updatedAt": "01/01/2027, 18:01:07 KST",
-  "totalEntries": 35,
+  "updatedAt": "01/01/2027, 19:01:13 KST",
+  "totalEntries": 36,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -115,10 +115,20 @@
       "type": "single",
       "service": "Deezer",
       "country": "Argentina",
-      "rank": 2,
+      "rank": 3,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-1"
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "Deezer",
+      "country": "Ukraine",
+      "rank": 35,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Christmas Love",
@@ -168,14 +178,14 @@
       "rank": 59,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-24"
+      "movement24h": "-23"
     },
     {
       "title": "Christmas Love",
       "type": "single",
       "service": "Deezer",
       "country": "Argentina",
-      "rank": 27,
+      "rank": 49,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "-22"
@@ -310,7 +320,7 @@
       "rank": 30,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-7"
+      "movement24h": "-12"
     },
     {
       "title": "MUSE",
@@ -585,7 +595,7 @@
         "rank": 59,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-24"
+        "movement24h": "-23"
       },
       {
         "title": "Like Crazy",
@@ -686,17 +696,27 @@
         "type": "single",
         "service": "Deezer",
         "country": "Argentina",
-        "rank": 2,
+        "rank": 3,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-1"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "Deezer",
+        "country": "Ukraine",
+        "rank": 35,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
       },
       {
         "title": "Christmas Love",
         "type": "single",
         "service": "Deezer",
         "country": "Argentina",
-        "rank": 27,
+        "rank": 49,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "-22"
@@ -711,7 +731,7 @@
         "rank": 30,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-7"
+        "movement24h": "-12"
       },
       {
         "title": "MUSE",
@@ -764,7 +784,7 @@
       "title": "Who",
       "type": "single",
       "service": "Deezer",
-      "totalEntries": 1,
+      "totalEntries": 2,
       "totalTop1": 0,
       "countriesTop1": []
     },
