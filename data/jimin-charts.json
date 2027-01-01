@@ -1,6 +1,6 @@
 {
-  "updatedAt": "02/01/2027, 07:01:02 KST",
-  "totalEntries": 37,
+  "updatedAt": "02/01/2027, 08:01:14 KST",
+  "totalEntries": 36,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -85,7 +85,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Romania",
-      "rank": 21,
+      "rank": 29,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -99,16 +99,6 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Greece",
-      "rank": 90,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
     },
     {
       "title": "Who",
@@ -165,10 +155,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Swaziland",
-      "rank": 18,
+      "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-3"
+      "movement24h": "-2"
     },
     {
       "title": "Christmas Love",
@@ -188,7 +178,7 @@
       "rank": 61,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-6"
+      "movement24h": "-5"
     },
     {
       "title": "Christmas Love",
@@ -205,10 +195,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Cape Verde",
-      "rank": 23,
+      "rank": 24,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "-1"
     },
     {
       "title": "Like Crazy",
@@ -306,21 +296,21 @@
       "title": "MUSE",
       "type": "album",
       "service": "Apple  Music",
-      "country": "Macau",
-      "rank": 30,
+      "country": "Russia",
+      "rank": 26,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "NE"
+      "movement24h": "+5"
     },
     {
       "title": "MUSE",
       "type": "album",
       "service": "Apple  Music",
-      "country": "Russia",
-      "rank": 34,
+      "country": "Macau",
+      "rank": 30,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-5"
+      "movement24h": "NE"
     },
     {
       "title": "MUSE",
@@ -360,7 +350,7 @@
       "rank": 51,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+4"
+      "movement24h": "+5"
     },
     {
       "title": "MUSE",
@@ -522,7 +512,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Romania",
-        "rank": 21,
+        "rank": 29,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -536,16 +526,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "="
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Greece",
-        "rank": 90,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
       },
       {
         "title": "Christmas Love",
@@ -572,10 +552,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Swaziland",
-        "rank": 18,
+        "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-3"
+        "movement24h": "-2"
       },
       {
         "title": "Christmas Love",
@@ -595,17 +575,17 @@
         "rank": 61,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-6"
+        "movement24h": "-5"
       },
       {
         "title": "Like Crazy",
         "type": "single",
         "service": "iTunes",
         "country": "Cape Verde",
-        "rank": 23,
+        "rank": 24,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "-1"
       },
       {
         "title": "Like Crazy",
@@ -665,7 +645,7 @@
         "rank": 51,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+4"
+        "movement24h": "+5"
       },
       {
         "title": "MUSE",
@@ -737,21 +717,21 @@
         "title": "MUSE",
         "type": "album",
         "service": "Apple  Music",
-        "country": "Macau",
-        "rank": 30,
+        "country": "Russia",
+        "rank": 26,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "NE"
+        "movement24h": "+5"
       },
       {
         "title": "MUSE",
         "type": "album",
         "service": "Apple  Music",
-        "country": "Russia",
-        "rank": 34,
+        "country": "Macau",
+        "rank": 30,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-5"
+        "movement24h": "NE"
       },
       {
         "title": "MUSE",
@@ -788,7 +768,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 4,
+      "totalEntries": 3,
       "totalTop1": 0,
       "countriesTop1": []
     },
