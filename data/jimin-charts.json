@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/01/2027, 09:01:19 KST",
+  "updatedAt": "01/01/2027, 10:01:28 KST",
   "totalEntries": 36,
   "totalTop1": 1,
   "services": [
@@ -168,7 +168,7 @@
       "rank": 58,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-25"
+      "movement24h": "-23"
     },
     {
       "title": "Christmas Love",
@@ -178,7 +178,7 @@
       "rank": 84,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-17"
+      "movement24h": "-10"
     },
     {
       "title": "Christmas Love",
@@ -350,7 +350,7 @@
       "rank": 56,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-4"
     },
     {
       "title": "MUSE",
@@ -595,7 +595,7 @@
         "rank": 58,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-25"
+        "movement24h": "-23"
       },
       {
         "title": "Christmas Love",
@@ -605,7 +605,7 @@
         "rank": 84,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-17"
+        "movement24h": "-10"
       },
       {
         "title": "Like Crazy",
@@ -665,7 +665,7 @@
         "rank": 56,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-4"
       },
       {
         "title": "MUSE",
