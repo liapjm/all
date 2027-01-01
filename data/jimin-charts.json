@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/01/2027, 20:01:16 KST",
+  "updatedAt": "01/01/2027, 21:01:14 KST",
   "totalEntries": 36,
   "totalTop1": 1,
   "services": [
@@ -155,10 +155,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Swaziland",
-      "rank": 17,
+      "rank": 18,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-3"
     },
     {
       "title": "Christmas Love",
@@ -317,10 +317,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 30,
+      "rank": 33,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-12"
+      "movement24h": "-15"
     },
     {
       "title": "MUSE",
@@ -572,10 +572,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Swaziland",
-        "rank": 17,
+        "rank": 18,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-3"
       },
       {
         "title": "Christmas Love",
@@ -728,10 +728,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 30,
+        "rank": 33,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-12"
+        "movement24h": "-15"
       },
       {
         "title": "MUSE",
