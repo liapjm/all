@@ -1,5 +1,5 @@
 {
-  "updatedAt": "02/01/2027, 00:01:23 KST",
+  "updatedAt": "02/01/2027, 01:01:03 KST",
   "totalEntries": 38,
   "totalTop1": 1,
   "services": [
@@ -85,7 +85,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Romania",
-      "rank": 11,
+      "rank": 12,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -188,7 +188,7 @@
       "rank": 59,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-22"
+      "movement24h": "-17"
     },
     {
       "title": "Christmas Love",
@@ -347,7 +347,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Taiwan",
-      "rank": 27,
+      "rank": 31,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -552,7 +552,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Romania",
-        "rank": 11,
+        "rank": 12,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -625,7 +625,7 @@
         "rank": 59,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-22"
+        "movement24h": "-17"
       },
       {
         "title": "Like Crazy",
@@ -672,7 +672,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Taiwan",
-        "rank": 27,
+        "rank": 31,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
