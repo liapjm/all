@@ -1,5 +1,5 @@
 {
-  "updatedAt": "02/01/2027, 23:01:02 KST",
+  "updatedAt": "03/01/2027, 00:01:11 KST",
   "totalEntries": 33,
   "totalTop1": 1,
   "services": [
@@ -277,10 +277,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 16,
+      "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+19"
+      "movement24h": "+16"
     },
     {
       "title": "MUSE",
@@ -658,10 +658,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 16,
+        "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+19"
+        "movement24h": "+16"
       },
       {
         "title": "MUSE",
