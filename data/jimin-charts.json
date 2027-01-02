@@ -1,6 +1,6 @@
 {
-  "updatedAt": "02/01/2027, 18:01:14 KST",
-  "totalEntries": 37,
+  "updatedAt": "02/01/2027, 19:01:18 KST",
+  "totalEntries": 35,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -95,7 +95,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Argentina",
-      "rank": 63,
+      "rank": 66,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -105,7 +105,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Romania",
-      "rank": 68,
+      "rank": 92,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -128,67 +128,7 @@
       "rank": 3,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-1"
-    },
-    {
-      "title": "Who",
-      "type": "single",
-      "service": "Deezer",
-      "country": "Ukraine",
-      "rank": 35,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Gambia",
-      "rank": 1,
-      "isTop1": true,
-      "movementLive": null,
       "movement24h": "="
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Swaziland",
-      "rank": 19,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-2"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Antigua and Barbuda",
-      "rank": 37,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-3"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "iTunes",
-      "country": "Uganda",
-      "rank": 63,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-4"
-    },
-    {
-      "title": "Christmas Love",
-      "type": "single",
-      "service": "Deezer",
-      "country": "Argentina",
-      "rank": 49,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "-22"
     },
     {
       "title": "Like Crazy",
@@ -229,6 +169,46 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Gambia",
+      "rank": 1,
+      "isTop1": true,
+      "movementLive": null,
+      "movement24h": "="
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Swaziland",
+      "rank": 19,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-2"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Antigua and Barbuda",
+      "rank": 37,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-3"
+    },
+    {
+      "title": "Christmas Love",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Uganda",
+      "rank": 63,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "-4"
     }
   ],
   "albums": [
@@ -337,10 +317,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 50,
+      "rank": 49,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "="
+      "movement24h": "+1"
     },
     {
       "title": "MUSE",
@@ -367,7 +347,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Taiwan",
-      "rank": 87,
+      "rank": 92,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -377,7 +357,7 @@
       "type": "album",
       "service": "iTunes",
       "country": "Australia",
-      "rank": 140,
+      "rank": 174,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -532,7 +512,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Argentina",
-        "rank": 63,
+        "rank": 66,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -542,50 +522,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Romania",
-        "rank": 68,
+        "rank": 92,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Gambia",
-        "rank": 1,
-        "isTop1": true,
-        "movementLive": null,
-        "movement24h": "="
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Swaziland",
-        "rank": 19,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-2"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Antigua and Barbuda",
-        "rank": 37,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-3"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "iTunes",
-        "country": "Uganda",
-        "rank": 63,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-4"
       },
       {
         "title": "Like Crazy",
@@ -628,6 +568,46 @@
         "movement24h": "="
       },
       {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Gambia",
+        "rank": 1,
+        "isTop1": true,
+        "movementLive": null,
+        "movement24h": "="
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Swaziland",
+        "rank": 19,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-2"
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Antigua and Barbuda",
+        "rank": 37,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-3"
+      },
+      {
+        "title": "Christmas Love",
+        "type": "single",
+        "service": "iTunes",
+        "country": "Uganda",
+        "rank": 63,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "-4"
+      },
+      {
         "title": "MUSE",
         "type": "album",
         "service": "iTunes",
@@ -642,10 +622,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 50,
+        "rank": 49,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "="
+        "movement24h": "+1"
       },
       {
         "title": "MUSE",
@@ -672,7 +652,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Taiwan",
-        "rank": 87,
+        "rank": 92,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -682,7 +662,7 @@
         "type": "album",
         "service": "iTunes",
         "country": "Australia",
-        "rank": 140,
+        "rank": 174,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -709,27 +689,7 @@
         "rank": 3,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-1"
-      },
-      {
-        "title": "Who",
-        "type": "single",
-        "service": "Deezer",
-        "country": "Ukraine",
-        "rank": 35,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
-      },
-      {
-        "title": "Christmas Love",
-        "type": "single",
-        "service": "Deezer",
-        "country": "Argentina",
-        "rank": 49,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "-22"
+        "movement24h": "="
       }
     ],
     "Apple  Music": [
@@ -802,14 +762,6 @@
     },
     {
       "title": "Who",
-      "type": "single",
-      "service": "Deezer",
-      "totalEntries": 2,
-      "totalTop1": 0,
-      "countriesTop1": []
-    },
-    {
-      "title": "Christmas Love",
       "type": "single",
       "service": "Deezer",
       "totalEntries": 1,
