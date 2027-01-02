@@ -1,6 +1,6 @@
 {
-  "updatedAt": "02/01/2027, 19:01:18 KST",
-  "totalEntries": 35,
+  "updatedAt": "02/01/2027, 20:01:02 KST",
+  "totalEntries": 34,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -280,7 +280,7 @@
       "rank": 16,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+14"
+      "movement24h": "+17"
     },
     {
       "title": "MUSE",
@@ -348,16 +348,6 @@
       "service": "iTunes",
       "country": "Taiwan",
       "rank": 92,
-      "isTop1": false,
-      "movementLive": null,
-      "movement24h": "NE"
-    },
-    {
-      "title": "MUSE",
-      "type": "album",
-      "service": "iTunes",
-      "country": "Australia",
-      "rank": 174,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -656,16 +646,6 @@
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
-      },
-      {
-        "title": "MUSE",
-        "type": "album",
-        "service": "iTunes",
-        "country": "Australia",
-        "rank": 174,
-        "isTop1": false,
-        "movementLive": null,
-        "movement24h": "NE"
       }
     ],
     "Shazam": [
@@ -701,7 +681,7 @@
         "rank": 16,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+14"
+        "movement24h": "+17"
       },
       {
         "title": "MUSE",
@@ -796,7 +776,7 @@
       "title": "MUSE",
       "type": "album",
       "service": "iTunes",
-      "totalEntries": 6,
+      "totalEntries": 5,
       "totalTop1": 0,
       "countriesTop1": []
     }
