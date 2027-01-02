@@ -1,5 +1,5 @@
 {
-  "updatedAt": "02/01/2027, 22:01:04 KST",
+  "updatedAt": "02/01/2027, 23:01:02 KST",
   "totalEntries": 33,
   "totalTop1": 1,
   "services": [
@@ -95,7 +95,7 @@
       "type": "single",
       "service": "iTunes",
       "country": "Argentina",
-      "rank": 75,
+      "rank": 77,
       "isTop1": false,
       "movementLive": null,
       "movement24h": "NE"
@@ -105,10 +105,10 @@
       "type": "single",
       "service": "iTunes",
       "country": "Romania",
-      "rank": 94,
+      "rank": 142,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-83"
+      "movement24h": "-131"
     },
     {
       "title": "Who",
@@ -188,7 +188,7 @@
       "rank": 19,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "-2"
+      "movement24h": "-1"
     },
     {
       "title": "Christmas Love",
@@ -492,7 +492,7 @@
         "type": "single",
         "service": "iTunes",
         "country": "Argentina",
-        "rank": 75,
+        "rank": 77,
         "isTop1": false,
         "movementLive": null,
         "movement24h": "NE"
@@ -502,10 +502,10 @@
         "type": "single",
         "service": "iTunes",
         "country": "Romania",
-        "rank": 94,
+        "rank": 142,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-83"
+        "movement24h": "-131"
       },
       {
         "title": "Like Crazy",
@@ -565,7 +565,7 @@
         "rank": 19,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "-2"
+        "movement24h": "-1"
       },
       {
         "title": "Christmas Love",
