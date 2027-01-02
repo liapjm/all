@@ -1,6 +1,6 @@
 {
-  "updatedAt": "02/01/2027, 12:01:23 KST",
-  "totalEntries": 35,
+  "updatedAt": "02/01/2027, 13:01:12 KST",
+  "totalEntries": 36,
   "totalTop1": 1,
   "services": [
     "Apple  Music",
@@ -79,6 +79,16 @@
       "isTop1": false,
       "movementLive": null,
       "movement24h": "="
+    },
+    {
+      "title": "Who",
+      "type": "single",
+      "service": "iTunes",
+      "country": "Argentina",
+      "rank": 33,
+      "isTop1": false,
+      "movementLive": null,
+      "movement24h": "NE"
     },
     {
       "title": "Who",
@@ -287,10 +297,10 @@
       "type": "album",
       "service": "Apple  Music",
       "country": "Russia",
-      "rank": 26,
+      "rank": 27,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+8"
+      "movement24h": "+7"
     },
     {
       "title": "MUSE",
@@ -327,10 +337,10 @@
       "type": "album",
       "service": "iTunes",
       "country": "Kyrgyzstan",
-      "rank": 49,
+      "rank": 50,
       "isTop1": false,
       "movementLive": null,
-      "movement24h": "+6"
+      "movement24h": "-1"
     },
     {
       "title": "MUSE",
@@ -501,6 +511,16 @@
         "title": "Who",
         "type": "single",
         "service": "iTunes",
+        "country": "Argentina",
+        "rank": 33,
+        "isTop1": false,
+        "movementLive": null,
+        "movement24h": "NE"
+      },
+      {
+        "title": "Who",
+        "type": "single",
+        "service": "iTunes",
         "country": "Romania",
         "rank": 38,
         "isTop1": false,
@@ -612,10 +632,10 @@
         "type": "album",
         "service": "iTunes",
         "country": "Kyrgyzstan",
-        "rank": 49,
+        "rank": 50,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+6"
+        "movement24h": "-1"
       },
       {
         "title": "MUSE",
@@ -698,10 +718,10 @@
         "type": "album",
         "service": "Apple  Music",
         "country": "Russia",
-        "rank": 26,
+        "rank": 27,
         "isTop1": false,
         "movementLive": null,
-        "movement24h": "+8"
+        "movement24h": "+7"
       },
       {
         "title": "MUSE",
@@ -748,7 +768,7 @@
       "title": "Who",
       "type": "single",
       "service": "iTunes",
-      "totalEntries": 3,
+      "totalEntries": 4,
       "totalTop1": 0,
       "countriesTop1": []
     },
